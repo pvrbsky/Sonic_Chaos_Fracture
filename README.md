@@ -10,10 +10,10 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [02](shots/02.md) | Sonic sprintuje lesem | 4 s | MP4 dokončeno |
 | [03](shots/03.md) | Tails detekuje anomálii | 6 s | MP4 dokončeno |
 | [04](shots/04.md) | První kontakt s anomálií | 5 s | MP4 dokončeno |
-| [05](shots/05.md) | Silver – First Look | 6 s | Finální render probíhá; naposledy 61/144 |
+| [05](shots/05.md) | Silver – First Look | 6 s | MP4 dokončeno |
 | [06–18](shots/06-18.md) | Původní storyboard: detaily k dohledání | 64 s celkem při zachování cíle 90 s | Plán |
 
-Hotový obraz: 20/90 s; po dokončení Shot 05: 26/90 s. Zvuková postprodukce a střih budou následovat.
+Hotový obraz: 26/90 s (28,9 %). Zvuková postprodukce a střih budou následovat.
 
 ## Dokumentace
 
