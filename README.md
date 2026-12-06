@@ -21,3 +21,25 @@ Hotový obraz: 26/90 s (28,9 %). Zvuková postprodukce a střih budou následova
 - [Pravidla pro náhledy a zveřejnění](docs/publication.md)
 
 Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely třetích stran, osobní lokální cesty a velké Blender soubory se do repozitáře standardně nenahrávají. Sonic a související postavy patří příslušným držitelům práv; nejde o oficiální projekt SEGA.
+
+## Galerie hotových záběrů
+
+### Shot 01 – Green Hills – panoráma města
+
+[![Green Hills – panoráma města](docs/previews/shot01.jpg)](shots/01.md)
+
+### Shot 02 – Sonic v lese – modré výboje
+
+[![Sonic v lese – modré výboje](docs/previews/shot02.jpg)](shots/02.md)
+
+### Shot 03 – Tails v dílně
+
+[![Tails v dílně](docs/previews/shot03.jpg)](shots/03.md)
+
+### Shot 04 – Sonic u fialové anomálie
+
+[![Sonic u fialové anomálie](docs/previews/shot04.jpg)](shots/04.md)
+
+### Shot 05 – Silver – psychokineze
+
+[![Silver – psychokineze](docs/previews/shot05.jpg)](shots/05.md)
