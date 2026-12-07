@@ -13,3 +13,5 @@
 - Diagnostika: 8 funkčně zapojených difuzních map, 5 nezapojených specular, materiály uniformní. Kosti téměř nulové délky. Navrženo rozlišení materiálů a připojení normálových map; orientaci a deformace nutno ověřit.
 
 - Eggman: 8 materiálů upraveno, 3 normálové mapy zapojeny, 16 packed images; uloženo. Další krok zpřehlednění Layoutu pro vizuální kontrolu postavy.
+
+- Layout Eggmana nastaven, Cube skryta, projekt uložen. Čeká se na vizuální kontrolu screenshotu.
