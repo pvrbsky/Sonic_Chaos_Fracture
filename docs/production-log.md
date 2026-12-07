@@ -17,3 +17,5 @@
 - Layout Eggmana nastaven, Cube skryta, projekt uložen. Čeká se na vizuální kontrolu screenshotu.
 
 - Screenshot Layoutu potvrzuje kompletní vzpřímený model Eggmana s texturami v T-póze. Následuje test přirozené pózy.
+
+- Test pózy Eggmana neúspěšný: paže výrazně protažené navzdory alignment 1.0. Záloha existuje; další pokus pouze lokální rotace a kontrola délek kloubů.
