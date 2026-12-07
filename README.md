@@ -2,7 +2,7 @@
 
 Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 minut, trailer 90 sekund. Repozitář zůstává soukromý do vydání traileru a samostatného rozhodnutí o zveřejnění.
 
-## Stav výroby – 6. 12. 2026
+## Stav výroby – 7. 12. 2026
 
 | Shot | Obsah | Délka | Stav |
 |---|---|---:|---|
@@ -11,9 +11,10 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [03](shots/03.md) | Tails detekuje anomálii | 6 s | MP4 dokončeno |
 | [04](shots/04.md) | První kontakt s anomálií | 5 s | MP4 dokončeno |
 | [05](shots/05.md) | Silver – First Look | 6 s | MP4 dokončeno |
-| [06–18](shots/06-18.md) | Původní storyboard: detaily k dohledání | 64 s celkem při zachování cíle 90 s | Plán |
+| [06](shots/06.md) | Shadow v kouři | 5 s | MP4 dokončeno |
+| [07–18](shots/06-18.md) | Zbývající storyboard | 59 s po zkrácení při střihu | Plán |
 
-Hotový obraz: 26/90 s (28,9 %). Zvuková postprodukce a střih budou následovat.
+Hotový obraz: 31/90 s (34,4 %). Zvuková postprodukce a střih budou následovat.
 
 ## Dokumentace
 
