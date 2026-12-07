@@ -6,3 +6,6 @@ Aktivní projekt Shot07 - The Alliance.blend potvrzen. Zdroj Eggman obsahuje 33 
 
 ## Poslední potvrzený krok – převod Eggmana
 Přenosný Blender 4.5.0 úspěšně vytvořil Eggman_Converted.blend na ploše. 1 mesh Eggman, 17461 vrcholů, 83 vertex groups, armatura Reference s 83 kostmi, 18/18 importovaných obrázků packed. OCIO varování: Blender 4.5 (OCIO 2.4.1) zdědil konfiguraci 2.5 z Blenderu 5.3; výstup uložen, barvy ověřit. Shot07 nezměněn. Další krok: append modelu do samostatné kolekce Shot07, diagnostika armature modifieru, vah, kostí, materiálů a rozměrů; bez renderu.
+
+## Poslední potvrzený krok – Eggman importován
+Shot07 - The Alliance.blend uložen; kolekce S07_Eggman, 32 importovaných objektů, mesh Eggman 17461 vrcholů, všechny s kladnou vahou, Armature modifier odkazuje na Reference (83 kostí). Rozměry 2.7172 × 0.7682 × 1.7028, spodní hranice Z=0. Osm materiálů Material__140,141,142,143,147,160,145,146; 13 packed images po append oproti 18 v konverzi. Bez shape keys, mimické kosti obočí, rtů, zubů, kníru a prstů. Další krok: diagnostika materiálových uzlů, textur, hierarchie a orientace kostí, následně test pózy a import Silvera. Zatím žádný render.
