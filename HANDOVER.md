@@ -9,3 +9,6 @@ Přenosný Blender 4.5.0 úspěšně vytvořil Eggman_Converted.blend na ploše.
 
 ## Poslední potvrzený krok – Eggman importován
 Shot07 - The Alliance.blend uložen; kolekce S07_Eggman, 32 importovaných objektů, mesh Eggman 17461 vrcholů, všechny s kladnou vahou, Armature modifier odkazuje na Reference (83 kostí). Rozměry 2.7172 × 0.7682 × 1.7028, spodní hranice Z=0. Osm materiálů Material__140,141,142,143,147,160,145,146; 13 packed images po append oproti 18 v konverzi. Bez shape keys, mimické kosti obočí, rtů, zubů, kníru a prstů. Další krok: diagnostika materiálových uzlů, textur, hierarchie a orientace kostí, následně test pózy a import Silvera. Zatím žádný render.
+
+## Poslední potvrzený krok – diagnostika materiálů a kostí
+Všech 8 materiálů Eggmana má packed difuzní mapu zapojenou do Base Color; 5 speculárních map nezapojeno. Roughness 0.5, Metallic 0 všude. Rig Reference má world scale 0.0254 a transformaci X->X, Y->Z, Z->-Y; pozor, skutečnou orientaci postavy ověřit vizuálně. Kosti prakticky nulové délky; animovat podle vektorů mezi hlavami kloubů. Další krok: nastavit materiály a připojit normal maps cloth, metal, seam; potom ověřit orientaci a pózu. Bez změn scény v diagnostice.
