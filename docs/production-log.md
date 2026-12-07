@@ -15,3 +15,5 @@
 - Eggman: 8 materiálů upraveno, 3 normálové mapy zapojeny, 16 packed images; uloženo. Další krok zpřehlednění Layoutu pro vizuální kontrolu postavy.
 
 - Layout Eggmana nastaven, Cube skryta, projekt uložen. Čeká se na vizuální kontrolu screenshotu.
+
+- Screenshot Layoutu potvrzuje kompletní vzpřímený model Eggmana s texturami v T-póze. Následuje test přirozené pózy.
