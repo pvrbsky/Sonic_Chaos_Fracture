@@ -3,3 +3,6 @@ Aktualizováno 7. 12. 2026. Soukromý fanfilm, trailer 90 s, film 30 min. Shoty 
 
 ## Poslední potvrzený krok – 19:30
 Aktivní projekt Shot07 - The Alliance.blend potvrzen. Zdroj Eggman obsahuje 33 souborů: Eggman.DAE, Eggman.SMD, Credits.txt, 30 PNG textur (difuzní, normálové, speculární, reflexní a další). Diagnostika bez změn scény. Další krok: převod DAE v přenosném Blenderu 4.5 do samostatného Eggman_Converted.blend; kostra, váhy a textury zatím neověřeny.
+
+## Poslední potvrzený krok – převod Eggmana
+Přenosný Blender 4.5.0 úspěšně vytvořil Eggman_Converted.blend na ploše. 1 mesh Eggman, 17461 vrcholů, 83 vertex groups, armatura Reference s 83 kostmi, 18/18 importovaných obrázků packed. OCIO varování: Blender 4.5 (OCIO 2.4.1) zdědil konfiguraci 2.5 z Blenderu 5.3; výstup uložen, barvy ověřit. Shot07 nezměněn. Další krok: append modelu do samostatné kolekce Shot07, diagnostika armature modifieru, vah, kostí, materiálů a rozměrů; bez renderu.
