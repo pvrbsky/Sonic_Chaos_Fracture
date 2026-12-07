@@ -15,3 +15,6 @@ Všech 8 materiálů Eggmana má packed difuzní mapu zapojenou do Base Color; 5
 
 ## Poslední potvrzený krok – materiály Eggmana
 Osm materiálů přejmenováno S07_Eggman_body/metal/cloth/face/lens_b/lens_g/beard/seam, nastaveny plánované roughness a metallic, normálové mapy metal/cloth/seam strength 0.4, 16 packed images, Shot07 uložen. Uživatel chce vidět Eggmana v Layoutu místo krychle. Další krok skrýt výchozí Cube, vybrat mesh Eggman, nastavit barevný solid viewport a přiblížit postavu. Zatím neprovedeno, žádný render.
+
+## Poslední potvrzený krok – Layout
+Eggman vybrán a vycentrován v Layoutu, výchozí Cube skryta ve viewportu a renderu, Solid Texture, overlays vypnuty. Shot07 uložen, render nespuštěn. Následuje screenshot Layoutu pro ověření orientace a textur, potom přirozená póza a import Silvera.
