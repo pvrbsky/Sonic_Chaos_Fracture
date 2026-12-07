@@ -18,3 +18,6 @@ Osm materiálů přejmenováno S07_Eggman_body/metal/cloth/face/lens_b/lens_g/be
 
 ## Poslední potvrzený krok – Layout
 Eggman vybrán a vycentrován v Layoutu, výchozí Cube skryta ve viewportu a renderu, Solid Texture, overlays vypnuty. Shot07 uložen, render nespuštěn. Následuje screenshot Layoutu pro ověření orientace a textur, potom přirozená póza a import Silvera.
+
+## Poslední potvrzený krok – vizuální kontrola Layoutu
+Screenshot potvrzuje viditelného vzpřímeného Eggmana v T-póze, barevné textury, kompletní hlavní části a skrytou výchozí krychli. Materiály ve finálním osvětlení dosud neověřeny. Další krok: test přirozené pózy pomocí světových vektorů mezi klouby, nikoli délky kostí; poté kontrola screenshotu a Silver import.
