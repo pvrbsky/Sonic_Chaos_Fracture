@@ -5,3 +5,5 @@
 - Repozitář přejmenován uživatelem na Sonic_Chaos_Fracture. Zaveden průběžný handover.
 
 - 19:30: potvrzen aktivní projekt Shot 07 a diagnostika Eggmana (DAE, SMD, 30 textur, Credits.txt). Zvolen převod DAE přes Blender 4.5; zatím neprovedeno.
+
+- Eggman.DAE převeden v Blenderu 4.5.0: 17461 vrcholů, 83 kostí/skupin, 18 zabalených obrázků. OCIO nekompatibilita zděděné konfigurace 5.3 nezastavila uložení; vizuální kontrola nutná. Další krok append a diagnostika.
