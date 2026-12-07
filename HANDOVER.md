@@ -12,3 +12,6 @@ Shot07 - The Alliance.blend uložen; kolekce S07_Eggman, 32 importovaných objek
 
 ## Poslední potvrzený krok – diagnostika materiálů a kostí
 Všech 8 materiálů Eggmana má packed difuzní mapu zapojenou do Base Color; 5 speculárních map nezapojeno. Roughness 0.5, Metallic 0 všude. Rig Reference má world scale 0.0254 a transformaci X->X, Y->Z, Z->-Y; pozor, skutečnou orientaci postavy ověřit vizuálně. Kosti prakticky nulové délky; animovat podle vektorů mezi hlavami kloubů. Další krok: nastavit materiály a připojit normal maps cloth, metal, seam; potom ověřit orientaci a pózu. Bez změn scény v diagnostice.
+
+## Poslední potvrzený krok – materiály Eggmana
+Osm materiálů přejmenováno S07_Eggman_body/metal/cloth/face/lens_b/lens_g/beard/seam, nastaveny plánované roughness a metallic, normálové mapy metal/cloth/seam strength 0.4, 16 packed images, Shot07 uložen. Uživatel chce vidět Eggmana v Layoutu místo krychle. Další krok skrýt výchozí Cube, vybrat mesh Eggman, nastavit barevný solid viewport a přiblížit postavu. Zatím neprovedeno, žádný render.
