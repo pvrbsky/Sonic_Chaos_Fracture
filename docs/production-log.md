@@ -19,3 +19,5 @@
 - Screenshot Layoutu potvrzuje kompletní vzpřímený model Eggmana s texturami v T-póze. Následuje test přirozené pózy.
 
 - Test pózy Eggmana neúspěšný: paže výrazně protažené navzdory alignment 1.0. Záloha existuje; další pokus pouze lokální rotace a kontrola délek kloubů.
+
+- Opravná póza Eggmana: lokální quaternion rotace zachovaly všechny čtyři měřené délky segmentů (poměr 1.0). Uloženo; čeká se na screenshot.
