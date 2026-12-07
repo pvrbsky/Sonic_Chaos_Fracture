@@ -21,3 +21,6 @@ Eggman vybrán a vycentrován v Layoutu, výchozí Cube skryta ve viewportu a re
 
 ## Poslední potvrzený krok – vizuální kontrola Layoutu
 Screenshot potvrzuje viditelného vzpřímeného Eggmana v T-póze, barevné textury, kompletní hlavní části a skrytou výchozí krychli. Materiály ve finálním osvětlení dosud neověřeny. Další krok: test přirozené pózy pomocí světových vektorů mezi klouby, nikoli délky kostí; poté kontrola screenshotu a Silver import.
+
+## Poslední krok – neúspěšná póza Eggmana
+Skript aim přepisující pose bone matrix ve světových souřadnicích vykázal alignment 1.0, ale screenshot ukazuje extrémně prodloužené paže. Póza zamítnuta, neanimovat ani nerenderovat. Záloha před skriptem existuje. Další krok reset matrix_basis a test pouze lokálních quaternion rotací, kontrola vzdáleností kloubů a screenshot. Příčina škálování/posunu zatím nepotvrzena.
