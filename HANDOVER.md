@@ -24,3 +24,6 @@ Screenshot potvrzuje viditelného vzpřímeného Eggmana v T-póze, barevné tex
 
 ## Poslední krok – neúspěšná póza Eggmana
 Skript aim přepisující pose bone matrix ve světových souřadnicích vykázal alignment 1.0, ale screenshot ukazuje extrémně prodloužené paže. Póza zamítnuta, neanimovat ani nerenderovat. Záloha před skriptem existuje. Další krok reset matrix_basis a test pouze lokálních quaternion rotací, kontrola vzdáleností kloubů a screenshot. Příčina škálování/posunu zatím nepotvrzena.
+
+## Poslední potvrzený krok – opravná póza Eggmana
+Lokální quaternion rotace po resetu kostí zachovaly délky kloubových segmentů: obě nadloktí 0.3225, obě předloktí 0.4403, poměry 1.0. Shot07 uložen, bez keyframes/renderu. Čeká se na screenshot pro ověření povrchové deformace; teprve po schválení pózy import Silvera.
