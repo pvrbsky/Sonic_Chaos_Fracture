@@ -21,3 +21,5 @@
 - Test pózy Eggmana neúspěšný: paže výrazně protažené navzdory alignment 1.0. Záloha existuje; další pokus pouze lokální rotace a kontrola délek kloubů.
 
 - Opravná póza Eggmana: lokální quaternion rotace zachovaly všechny čtyři měřené délky segmentů (poměr 1.0). Uloženo; čeká se na screenshot.
+
+- 19:55: druhá Eggmanova póza vizuálně zamítnuta, paže nadále protažené i při správných délkách kloubů. Další krok diagnostika skinningu a pomocných kostí po návratu do T-pózy. Práce ukončena na žádost uživatele, bez dalšího skriptu či renderu.
