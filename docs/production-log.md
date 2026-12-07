@@ -1,0 +1,5 @@
+# Produkční deník
+## 7. 12. 2026
+- Shot 06 Fast: 16 renderovacích a volumetrických vzorků, dlaždice 16 px. Test 72: 58,6 s; sekvence 3195,6 s, 120 snímků. MP4 ověřeno, náhled na GitHubu, vizuální schválení. 149 PNG a 25 záloh přesunuto do koše, 4375,15 MiB; koš nevyprázdněn.
+- Shot 07: získán Eggman, projekt pojmenován, čeká se na výpis zdrojových souborů.
+- Repozitář přejmenován uživatelem na Sonic_Chaos_Fracture. Zaveden průběžný handover.
