@@ -44,3 +44,7 @@ Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely
 ### Shot 05 – Silver – psychokineze
 
 [![Silver – psychokineze](docs/previews/shot05.jpg)](shots/05.md)
+
+### Shot 06 – Shadow v kouři
+
+[![Shadow v kouři](docs/previews/shot06.jpg)](shots/06.md)
