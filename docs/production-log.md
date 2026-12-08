@@ -38,3 +38,5 @@
 - Screenshot potvrzuje opravu Eggmanových paží; základní póza schválena. Přechod k diagnostice zdroje Silvera a selektivnímu importu.
 
 - Identifikovány čtyři objekty Silvera ve zdroji Shot05 (150 objektů celkem). Odeslán selektivní import bez prostředí a efektů; čeká se na výsledek.
+
+- 8. 12., konec práce: Eggmanova opravená póza schválena a Silver importován (109 kostí, 3 meshe, eyelid MASK zachován, původní animace odpojena). Projekt uložen, bez renderu. Další krok vizuální a geometrická kontrola Silvera a rozmístění postav. Uživatel ukončil práci.
