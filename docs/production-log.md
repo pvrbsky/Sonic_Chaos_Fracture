@@ -23,3 +23,6 @@
 - Opravná póza Eggmana: lokální quaternion rotace zachovaly všechny čtyři měřené délky segmentů (poměr 1.0). Uloženo; čeká se na screenshot.
 
 - 19:55: druhá Eggmanova póza vizuálně zamítnuta, paže nadále protažené i při správných délkách kloubů. Další krok diagnostika skinningu a pomocných kostí po návratu do T-pózy. Práce ukončena na žádost uživatele, bez dalšího skriptu či renderu.
+
+## 8. 12. 2026
+- Obnovena T-póza Eggmana a proveden izolovaný test 10° levého nadloktí. Max posun vrcholu .32218, P99 .31352. Rest bounds obnoveny, uloženo. Rig a mesh mají rozdílnou orientaci world matrix, pomocné kosti váhované; příčina deformace neověřena. Další krok kontrola pivotů a rigidní deformace.
