@@ -26,3 +26,5 @@
 
 ## 8. 12. 2026
 - Obnovena T-póza Eggmana a proveden izolovaný test 10° levého nadloktí. Max posun vrcholu .32218, P99 .31352. Rest bounds obnoveny, uloženo. Rig a mesh mají rozdílnou orientaci world matrix, pomocné kosti váhované; příčina deformace neověřena. Další krok kontrola pivotů a rigidní deformace.
+
+- Diagnostika pivotů potvrdila chybnou orientaci armatury vůči meshi (Rx90°); ramena/head mimo povrch. Rigidní transformace 2345 vrcholů max chyba 1e-6. Další krok bezpečná korekce orientace a test s rollbackem.
