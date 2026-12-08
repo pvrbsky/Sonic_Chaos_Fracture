@@ -48,3 +48,6 @@ Script 592ed34e... úspěšný, Shot07 uložen. UpperArm L/R .3225, ForeArm L/R 
 
 ## 8. 12. – Eggmanova póza vizuálně schválena
 Screenshot v Layoutu potvrzuje normální proporce paží po opravě orientace rigu. Základní postoj schválen, prsty později mírně pokrčit. Šedý Solid viewport, materiály nebyly tímto screenshotem ověřeny. Další krok: prohlédnout zdroj Silvera (Shot5 - First Look.blend), identifikovat mesh, armaturu, závislosti a materiály pro selektivní append bez starého prostředí, kamery a světel. Bez renderu.
+
+## 8. 12. – identifikace Silvera
+Zdroj Shot5 - First Look.blend dostupný, 150 objektů. Kolekce Silver_Imported, Shot05_Environment, S05_Psychokinesis, Collection. Kandidáti Silver_Armature, Silver_Body, Silver_LMouth, Silver_RMouth. Action S05_Silver_First_Look. Odeslán selektivní append těchto čtyř objektů do S07_Silver, odpojení animace a reset pose, kontrola armature modifierů, zachování materiálů a modifierů včetně opravy víček. Výsledek importu dosud nepotvrzen. Dále ověřit závislosti, oči, rozměry a rozmístit postavy. Bez renderu.
