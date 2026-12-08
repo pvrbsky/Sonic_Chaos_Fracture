@@ -32,3 +32,5 @@
 - Korekce rigu: první skript zastaven na neexistujícím Object.parent_recursive, před změnou orientace. Odeslána oprava s vlastní funkcí depth; čeká se na výsledek.
 
 - Korekce orientace Eggmanova rigu úspěšná: klouby nyní ve správné výšce, rest mesh max change 3.9e-7. Uloženo, záloha existuje. Následuje test pózy a vizuální kontrola.
+
+- Po korekci orientace rigu základní póza numericky úspěšná: délky paží zachovány, šířka 2.7172 -> 1.1613, výška a spodní hranice beze změny. Projekt uložen. Čeká se na screenshot, poté import Silvera.
