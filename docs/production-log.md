@@ -30,3 +30,5 @@
 - Diagnostika pivotů potvrdila chybnou orientaci armatury vůči meshi (Rx90°); ramena/head mimo povrch. Rigidní transformace 2345 vrcholů max chyba 1e-6. Další krok bezpečná korekce orientace a test s rollbackem.
 
 - Korekce rigu: první skript zastaven na neexistujícím Object.parent_recursive, před změnou orientace. Odeslána oprava s vlastní funkcí depth; čeká se na výsledek.
+
+- Korekce orientace Eggmanova rigu úspěšná: klouby nyní ve správné výšce, rest mesh max change 3.9e-7. Uloženo, záloha existuje. Následuje test pózy a vizuální kontrola.
