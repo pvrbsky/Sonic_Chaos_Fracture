@@ -42,3 +42,6 @@ Script digest d640a838... selhal na AttributeError: Object nemá parent_recursiv
 
 ## 8. 12. – korekce orientace rigu úspěšná
 Opravený skript c52f6607... úspěšný, Shot07 uložen. Rest mesh max change 3.9e-7. World klouby Hips (0,-.0053,.9245), Head (0,.0329,1.4813), UpperArm_L (.2268,.0547,1.4768), ForeArm_L (.5493,.0548,1.4768), Hand_L (.9896,.0548,1.4768), pravá strana zrcadlová, chodidla Z .1912. Záloha BeforeScript_1796753214503123400.blend. Orientace opravena, původní geometrie zachována, bez keyframes/renderu. Další krok: lokální quaternion rotace paží, kontrola délek a evaluated mesh bounds, screenshot. Vizuální deformace po opravě zatím nepotvrzena.
+
+## 8. 12. – přirozená póza po opravě rigu, numericky úspěšná
+Script 592ed34e... úspěšný, Shot07 uložen. UpperArm L/R .3225, ForeArm L/R .4403, alignment 1.0. Rest bounds X ±1.358606, posed X -.579760.. .581545; Y -.490492.. .277718 a Z .00001054..1.702844 beze změny. Geometrie nezasahuje pod podlahu. Lokální quaternion rotace po korekci rigu; žádné keyframes/render. Backup BeforeScript_1796753465322443600.blend. Další krok screenshot Layoutu, vizuální kontrola paží a rukou; po schválení import Silvera ze Shot05. Nepovažovat vizuální kvalitu za potvrzenou před screenshotem.
