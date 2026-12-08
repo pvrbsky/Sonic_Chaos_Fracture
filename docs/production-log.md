@@ -36,3 +36,5 @@
 - Po korekci orientace rigu základní póza numericky úspěšná: délky paží zachovány, šířka 2.7172 -> 1.1613, výška a spodní hranice beze změny. Projekt uložen. Čeká se na screenshot, poté import Silvera.
 
 - Screenshot potvrzuje opravu Eggmanových paží; základní póza schválena. Přechod k diagnostice zdroje Silvera a selektivnímu importu.
+
+- Identifikovány čtyři objekty Silvera ve zdroji Shot05 (150 objektů celkem). Odeslán selektivní import bez prostředí a efektů; čeká se na výsledek.
