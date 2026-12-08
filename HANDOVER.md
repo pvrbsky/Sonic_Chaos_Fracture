@@ -39,3 +39,6 @@ Rig world Rx90° oproti mesh world; hlavy kostí jsou v armature prostoru již Z
 
 ## 8. 12. – oprava orientace, první pokus zastaven
 Script digest d640a838... selhal na AttributeError: Object nemá parent_recursive, před změnou world orientace rigu. Póza byla resetována, projekt nebyl uložen tímto skriptem. Opravený příkaz používá vlastní depth(o) s průchodem o.parent, zachovává world matice potomků, kontrolu rest mesh max error <0.0001 a výšku hlavy/ramene 1.3–1.7, rollback při chybě. Oprava zatím nepotvrzena; čeká se na script_status. Bez renderu.
+
+## 8. 12. – korekce orientace rigu úspěšná
+Opravený skript c52f6607... úspěšný, Shot07 uložen. Rest mesh max change 3.9e-7. World klouby Hips (0,-.0053,.9245), Head (0,.0329,1.4813), UpperArm_L (.2268,.0547,1.4768), ForeArm_L (.5493,.0548,1.4768), Hand_L (.9896,.0548,1.4768), pravá strana zrcadlová, chodidla Z .1912. Záloha BeforeScript_1796753214503123400.blend. Orientace opravena, původní geometrie zachována, bez keyframes/renderu. Další krok: lokální quaternion rotace paží, kontrola délek a evaluated mesh bounds, screenshot. Vizuální deformace po opravě zatím nepotvrzena.
