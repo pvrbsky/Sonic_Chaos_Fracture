@@ -36,3 +36,6 @@ Shot07 aktivní, EEVEE Full HD 24 FPS, zatím 250 frames, default Camera, sample
 
 ## 8. 12. – potvrzena nesprávná orientace kloubů
 Rig world Rx90° oproti mesh world; hlavy kostí jsou v armature prostoru již Z-up. World Head (0,-1.4813,.0329), weighted centroid (-.0005,-.0428,1.5827); UpperArm_L (.2268,-1.4768,.0547), centroid (.5271,.0535,1.4706). Podobný nesoulad obou paží. Test 10°: 2345 plně ovlivněných vrcholů, rigid transform error max 1e-6, mean zaokrouhleně 0. Deformace kolem chybného pivotu, nikoli prokázaná chyba vah. Rest pose obnovena, bez save/renderu. Další krok: bezpečně srovnat world orientaci rig s mesh při zachování world transformací všech potomků, ověřit rest mesh a skutečné kloubové pozice, izolovaný test pózy. Při neúspěchu rollback. Zdroj zachovat.
+
+## 8. 12. – oprava orientace, první pokus zastaven
+Script digest d640a838... selhal na AttributeError: Object nemá parent_recursive, před změnou world orientace rigu. Póza byla resetována, projekt nebyl uložen tímto skriptem. Opravený příkaz používá vlastní depth(o) s průchodem o.parent, zachovává world matice potomků, kontrolu rest mesh max error <0.0001 a výšku hlavy/ramene 1.3–1.7, rollback při chybě. Oprava zatím nepotvrzena; čeká se na script_status. Bez renderu.
