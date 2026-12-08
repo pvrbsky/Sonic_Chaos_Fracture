@@ -34,3 +34,5 @@
 - Korekce orientace Eggmanova rigu úspěšná: klouby nyní ve správné výšce, rest mesh max change 3.9e-7. Uloženo, záloha existuje. Následuje test pózy a vizuální kontrola.
 
 - Po korekci orientace rigu základní póza numericky úspěšná: délky paží zachovány, šířka 2.7172 -> 1.1613, výška a spodní hranice beze změny. Projekt uložen. Čeká se na screenshot, poté import Silvera.
+
+- Screenshot potvrzuje opravu Eggmanových paží; základní póza schválena. Přechod k diagnostice zdroje Silvera a selektivnímu importu.
