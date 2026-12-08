@@ -45,3 +45,6 @@ Opravený skript c52f6607... úspěšný, Shot07 uložen. Rest mesh max change 3
 
 ## 8. 12. – přirozená póza po opravě rigu, numericky úspěšná
 Script 592ed34e... úspěšný, Shot07 uložen. UpperArm L/R .3225, ForeArm L/R .4403, alignment 1.0. Rest bounds X ±1.358606, posed X -.579760.. .581545; Y -.490492.. .277718 a Z .00001054..1.702844 beze změny. Geometrie nezasahuje pod podlahu. Lokální quaternion rotace po korekci rigu; žádné keyframes/render. Backup BeforeScript_1796753465322443600.blend. Další krok screenshot Layoutu, vizuální kontrola paží a rukou; po schválení import Silvera ze Shot05. Nepovažovat vizuální kvalitu za potvrzenou před screenshotem.
+
+## 8. 12. – Eggmanova póza vizuálně schválena
+Screenshot v Layoutu potvrzuje normální proporce paží po opravě orientace rigu. Základní postoj schválen, prsty později mírně pokrčit. Šedý Solid viewport, materiály nebyly tímto screenshotem ověřeny. Další krok: prohlédnout zdroj Silvera (Shot5 - First Look.blend), identifikovat mesh, armaturu, závislosti a materiály pro selektivní append bez starého prostředí, kamery a světel. Bez renderu.
