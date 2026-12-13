@@ -90,3 +90,6 @@ Reaktorová grafika schválena, kontaktní stíny mírně lepší, Fog Glow v ak
 
 ## 13. 12. – optimalizace stínů potvrzena
 Script e01a9c4a... úspěšný. ColdFill a CyanRim shadow off, taa_render_samples 16, shadow_ray_count 1, shadow_step_count 4, use_raytracing False, Key shadow on dle skriptu. Reaktor a Fog Glow zachovány. Projekt uložen, backup BeforeScript_1797181810462441000.blend. Vyžádán třetí preview frame 1, výsledek zatím nepotvrzen. Porovnat čas s 15.4 a 52.1 s, vizuálně zkontrolovat, potom animace postav. Bez potvrzeného zrychlení zatím.
+
+## 13. 12. – optimalizovaný preview schválen
+Třetí preview frame 1 complete 1/1, 6.2 s, exit code 0, running false, složka preview_51ed966e8e49. Obrázek frame_0001(3) vizuálně schválen: reaktor, materiály a barevnost zachovány, bez zásadního zhoršení proti druhému preview. Úspora času 88.1 % proti 52.1 s, 59.7 % proti 15.4 s. FullHD čas zatím neověřen. Prostředí a světla ponechat. Další krok základní animace lokálními quaterniony (Eggman head turn, Silver pravá ruka, jemný pohyb těla, kamera); mimika a psychokineze samostatně. Kontrola kloubů a bounds před uložením. Žádný render neběží.
