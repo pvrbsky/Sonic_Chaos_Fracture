@@ -59,3 +59,5 @@
 - Preview frame 1 vizuálně zkontrolován a základní osvětlení schváleno. Navrženy odlišná grafika prostředního monitoru, kontaktní stíny a jemný Fog Glow bez volumetriky.
 
 - Vizuální doladění provedeno: reaktorová grafika 12 objektů, stíny, Fog Glow. Projekt uložen. Vyžádán druhý preview snímku 1 pro porovnání vzhledu a výkonu.
+
+- Druhý preview frame 1 dokončen za 52.1 s (původně 15.4 s, 3.38×). Bez chyby, ale výrazné zpomalení. Čeká se na obrázek, poté optimalizace stínů a případně compositoru.
