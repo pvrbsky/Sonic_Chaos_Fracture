@@ -67,3 +67,5 @@
 - Optimalizace stínů úspěšná: 16 samples, 1 ray/4 steps, raytracing off, fill/rim bez stínů, reaktor a Fog Glow zachovány. Uloženo. Vyžádán třetí preview, skutečné zrychlení zatím neověřeno.
 
 - Třetí preview 6.2 s, 1/1, bez chyby. Vizuálně schválen, úspora času 88.1 % proti 52.1 s. Přechod k animaci obou postav, prostředí zachovat.
+
+- Základní animace obou postav a kamery vytvořena, šest klíčových póz, projekt uložen na frame 72. Bez renderu a psychokinetických efektů. Následuje vizuální kontrola pózy.
