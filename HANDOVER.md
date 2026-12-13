@@ -66,3 +66,6 @@ Screenshot potvrzuje obě postavy s texturami, Silver otevřené oči, přirozen
 
 ## 13. 12. – technologická základna vytvořena
 Script c2d34a83... úspěšný, S07_Base 59 objektů, projekt uložen, postavy nezměněny. DeprecationWarning Material.use_nodes pro budoucí Blender 6.0, nikoli chyba 5.3. Backup BeforeScript_1797178851182666500.blend. Bez renderu. Další krok statická filmová kamera a tříbodové osvětlení, EEVEE úsporné nastavení, screenshot z kamery, později test render a animace. Vizuální podoba základny dosud nepotvrzena.
+
+## 13. 12. – kamera a světla vytvořeny
+Script 15b511aa... úspěšný, S07_Cinematography 4 objekty (kamera a 3 area světla), kamera S07_FilmCamera 55 mm, pozice (0,-6.2,1.42), target (-.05,.05,.97). Key 380 W, ColdFill 180 W, CyanRim 260 W, fill/rim bez stínů podle skriptu. EEVEE FullHD, 120 frames/24 FPS. Projekt uložen, backup BeforeScript_1797179000952252500.blend. World.use_nodes DeprecationWarning pro Blender 6.0, bez chyby. Bez renderu. Další krok screenshot pohledu z kamery, kontrola kompozice a poté test osvětlení; skutečný vzhled a počet samples ještě ověřit.
