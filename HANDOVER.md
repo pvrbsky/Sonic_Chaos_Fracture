@@ -81,3 +81,6 @@ Bearder render_status complete, profile preview, frame 1, 1/1, elapsed 15.4 s, e
 
 ## 13. 12. – vizuální doladění provedeno
 Script 452bfe7e... úspěšný, S07_VisualDetails 12 objektů reaktorové grafiky prostředního monitoru, původní grafika skryta. Podle skriptu Key size 2.2, fill/rim stíny zapnuty, Fog Glow strength .4 a threshold 1.2 pokud sockety dostupné. Projekt uložen, backup BeforeScript_1797179952593806100.blend. DeprecationWarning Scene.compositing_node_group pro Blender 6.0, bez chyby. Odeslán druhý preview frame 1, dosud nepotvrzen. Ověřit, že nejde o cached předchozí render, vizuálně porovnat stíny a glow, čas vůči 15.4 s. Poté animace postav.
+
+## 13. 12. – druhý preview dokončen, výkonnostní regrese
+Preview frame 1 complete, 1/1, exit code 0, 52.1 s, složka Bearder_renders/Shot07 - The Alliance_preview_cdadd3c5c9aa. První preview 15.4 s, nyní 3.38× (+238.3 %). Vizuální výsledek zatím neposkytnut. Pravděpodobné příčiny: zapnuté stíny fill/rim, zvýšené shadow rays/steps, Fog Glow; jednotlivé vlivy zatím neizolovány. Další krok screenshot druhého renderu, zachovat reaktorovou grafiku a podle vzhledu optimalizovat stíny samostatně, případně otestovat compositor. Neextrapolovat preview na FullHD jako potvrzený čas. Poté animace.
