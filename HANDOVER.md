@@ -87,3 +87,6 @@ Preview frame 1 complete, 1/1, exit code 0, 52.1 s, složka Bearder_renders/Shot
 
 ## 13. 12. – druhý preview vizuálně zkontrolován
 Reaktorová grafika schválena, kontaktní stíny mírně lepší, Fog Glow v aktuálním obrazu sotva patrný. Vizuální přínos neospravedlňuje 52.1 s proti 15.4 s. Odeslán optimalizační skript: Key shadow on size 2.2, ColdFill/CyanRim shadow off, shadow_ray_count 1, shadow_step_count 4, taa_render_samples 16, raytracing off pokud dostupné. Zachovat reaktor a Fog Glow pro psychokinezi. Výsledek skriptu dosud nepotvrzen. Další krok třetí preview frame 1, porovnání času a vzhledu, poté animace. Příčina zpomalení dosud neizolována.
+
+## 13. 12. – optimalizace stínů potvrzena
+Script e01a9c4a... úspěšný. ColdFill a CyanRim shadow off, taa_render_samples 16, shadow_ray_count 1, shadow_step_count 4, use_raytracing False, Key shadow on dle skriptu. Reaktor a Fog Glow zachovány. Projekt uložen, backup BeforeScript_1797181810462441000.blend. Vyžádán třetí preview frame 1, výsledek zatím nepotvrzen. Porovnat čas s 15.4 a 52.1 s, vizuálně zkontrolovat, potom animace postav. Bez potvrzeného zrychlení zatím.
