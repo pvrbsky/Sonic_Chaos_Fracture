@@ -65,3 +65,5 @@
 - Druhý preview vizuálně zkontrolován. Reaktor schválen, malý přínos stínů/glow vzhledem k času. Odeslána optimalizace stínů při zachování reaktoru a Fog Glow. Čeká se na výsledek skriptu a třetí preview.
 
 - Optimalizace stínů úspěšná: 16 samples, 1 ray/4 steps, raytracing off, fill/rim bez stínů, reaktor a Fog Glow zachovány. Uloženo. Vyžádán třetí preview, skutečné zrychlení zatím neověřeno.
+
+- Třetí preview 6.2 s, 1/1, bez chyby. Vizuálně schválen, úspora času 88.1 % proti 52.1 s. Přechod k animaci obou postav, prostředí zachovat.
