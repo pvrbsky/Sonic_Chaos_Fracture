@@ -2,7 +2,7 @@
 
 Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 minut, trailer 90 sekund. Repozitář zůstává soukromý do vydání traileru a samostatného rozhodnutí o zveřejnění.
 
-## Stav výroby – 7. 12. 2026
+## Stav výroby – 13. 12. 2026
 
 | Shot | Obsah | Délka | Stav |
 |---|---|---:|---|
@@ -12,9 +12,10 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [04](shots/04.md) | První kontakt s anomálií | 5 s | MP4 dokončeno |
 | [05](shots/05.md) | Silver – First Look | 6 s | MP4 dokončeno |
 | [06](shots/06.md) | Shadow v kouři | 5 s | MP4 dokončeno |
-| [07–18](shots/06-18.md) | Zbývající storyboard | 59 s po zkrácení při střihu | Plán |
+| [07](shots/07.md) | The Alliance | 5 s | MP4 dokončeno |
+| [08–18](shots/06-18.md) | Zbývající storyboard | 54 s po zkrácení při střihu | Plán |
 
-Hotový obraz: 31/90 s (34,4 %). Zvuková postprodukce a střih budou následovat.
+Hotový obraz: 36/90 s (40 %). Zvuková postprodukce a střih budou následovat.
 
 ## Dokumentace
 
