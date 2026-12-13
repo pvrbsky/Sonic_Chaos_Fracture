@@ -45,3 +45,5 @@
 - Silverova diagnostika úspěšná: shodná orientace rig/mesh, klouby odpovídají geometrii, eyelid MASK aktivní. Výšky Silver 1.1814, Eggman 1.7028. Další krok rozmístění, póza Silvera a společný Layout. Bez renderu.
 
 - Společné rozmístění Eggmana a Silvera úspěšné, Silverova póza geometricky prošla, bez překrývání, výšky a podlaha zachovány. Nastaveno 120 frames/24 FPS, projekt uložen. Čeká se na screenshot Layoutu.
+
+- Společný Layout vizuálně schválen: obě postavy texturované, Silver oči otevřené, bez zjevných deformací. Přechod ke stavbě technologické základny.
