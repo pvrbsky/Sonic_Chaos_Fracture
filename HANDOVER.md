@@ -96,3 +96,6 @@ Třetí preview frame 1 complete 1/1, 6.2 s, exit code 0, running false, složka
 
 ## 13. 12. – základní animace vytvořena
 Script 7f682937... úspěšný, šest klíčových póz f1/24/48/72/96/120, Eggman Head yaw 0/3/28/30/24/12°, Silver pravá ruka blend 0/0/.12/1/1/.85. Podle skriptu animovány také Spine obou, Silver Head, UpperArm_R a ForeArm_R, kamera push-in .24 jednotky. Projekt uložen na frame 72, backup BeforeScript_1797183319495874800.blend. Bez renderu a psychokinetických efektů. Další krok screenshot frame 72, ověřit směr pohledu, deformace, polohu ruky a kompozici; podle výsledku upravit pózu, mimiku, prsty a přidat psychokinezi. Vizuální ani časová kontrola celé animace dosud neprovedena.
+
+## 13. 12. – kontrola animace frame 72
+Screenshot potvrzuje otočení Eggmanovy hlavy k Silverovi a zvednutí Silverovy pravé ruky. Ruka je příliš blízko obličeje; navrženo vysunout ji do prostoru mezi postavami úpravou existujících quaternion keyframes f48/72/96/120, bez nové akce. Solid viewport šedý/kovový, materiály zde neposuzovat. Odeslán návrh korekce paže; výsledek zatím nepotvrzen. Poté screenshot f72, kontrola zápěstí a efekt psychokineze.
