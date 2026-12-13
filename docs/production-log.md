@@ -100,3 +100,6 @@ Script 6d21c066... úspěšný. Ověřeno 120 souvisle pojmenovaných neprázdn�
 
 ## 13. 12. – kontrola dodaného preview MP4
 Uživatel dodal Shot07_The_Alliance_PREVIEW.mp4. FFprobe potvrdil 960×540, 24 FPS, 120 snímků, 5.000 s. Asistentka vizuálně zkontrolovala deset vzorků v půlsekundových intervalech: kompozice, materiály, gesto Silvera a náběh psychokineze vyhovují; Eggmanova reakce je velmi decentní a scéna spíše statická. Doporučeno mírné naklonění Eggmana a výraznější reakce hlavy před finálním renderem, pokud uživatel souhlasí. Kontrola vzorků není přímým ověřením plynulosti přehrávání všech snímků. Finální render dosud nespouštěn.
+
+## 13. 12. – uživatel schválil animaci Shot07
+Uživatel po kontrole preview MP4 schválil současnou animaci a požádal pokračovat. Navrhovaná dodatečná reakce Eggmana se nebude realizovat. Zachovat stávající projekt a efekty beze změn. Odeslán příkaz render_start profile original frame 84 pro test FullHD před finální sekvencí; výsledek zatím nepotvrzen. Po úspěšném testu a kontrole obrazu následuje original render 120 snímků, MP4 a aktualizace galerie a stavu výroby. Zvuk a střih později.
