@@ -78,3 +78,6 @@ Bearder render_status complete, profile preview, frame 1, 1/1, elapsed 15.4 s, e
 
 ## 13. 12. – preview frame 1 vizuálně zkontrolován
 960×540 náhled: textury a oči obou postav správné, cyan osvětlení a červený kabát kontrastují, základna čitelná. Slabé kontaktní stíny, tři podobné monitory, zatím bez výrazné záře. Základní osvětlení schváleno, navrženo odlišit prostřední monitor energetickým reaktorem, přidat jemné kontaktní stíny a Fog Glow bez volumetriky. Další krok vizuální doladění, následně animace. Úpravy zatím nepotvrzeny.
+
+## 13. 12. – vizuální doladění provedeno
+Script 452bfe7e... úspěšný, S07_VisualDetails 12 objektů reaktorové grafiky prostředního monitoru, původní grafika skryta. Podle skriptu Key size 2.2, fill/rim stíny zapnuty, Fog Glow strength .4 a threshold 1.2 pokud sockety dostupné. Projekt uložen, backup BeforeScript_1797179952593806100.blend. DeprecationWarning Scene.compositing_node_group pro Blender 6.0, bez chyby. Odeslán druhý preview frame 1, dosud nepotvrzen. Ověřit, že nejde o cached předchozí render, vizuálně porovnat stíny a glow, čas vůči 15.4 s. Poté animace postav.
