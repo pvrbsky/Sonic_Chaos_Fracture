@@ -40,3 +40,6 @@
 - Identifikovány čtyři objekty Silvera ve zdroji Shot05 (150 objektů celkem). Odeslán selektivní import bez prostředí a efektů; čeká se na výsledek.
 
 - 8. 12., konec práce: Eggmanova opravená póza schválena a Silver importován (109 kostí, 3 meshe, eyelid MASK zachován, původní animace odpojena). Projekt uložen, bez renderu. Další krok vizuální a geometrická kontrola Silvera a rozmístění postav. Uživatel ukončil práci.
+
+## 13. 12. 2026
+- Silverova diagnostika úspěšná: shodná orientace rig/mesh, klouby odpovídají geometrii, eyelid MASK aktivní. Výšky Silver 1.1814, Eggman 1.7028. Další krok rozmístění, póza Silvera a společný Layout. Bez renderu.
