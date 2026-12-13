@@ -63,3 +63,6 @@ Script aef2404f... úspěšný. Eggman root posun (-.9,.12,0), rotace Z +25°, S
 
 ## 13. 12. – společný Layout vizuálně schválen
 Screenshot potvrzuje obě postavy s texturami, Silver otevřené oči, přirozené paže, Eggman správné proporce. Bez zjevných deformací. Zachovat měřítko a odstup, další natočení během animace. Další krok S07_Base: tmavá kovová podlaha, zadní stěna, řídicí konzole, 3 monitory s cyan grafikou, konstrukční sloupy a červené emisní pásy, jednoduchá geometrie bez volumetriky. Odeslán návrh stavby, výsledek zatím nepotvrzen. Poté screenshot a kamera/světla.
+
+## 13. 12. – technologická základna vytvořena
+Script c2d34a83... úspěšný, S07_Base 59 objektů, projekt uložen, postavy nezměněny. DeprecationWarning Material.use_nodes pro budoucí Blender 6.0, nikoli chyba 5.3. Backup BeforeScript_1797178851182666500.blend. Bez renderu. Další krok statická filmová kamera a tříbodové osvětlení, EEVEE úsporné nastavení, screenshot z kamery, později test render a animace. Vizuální podoba základny dosud nepotvrzena.
