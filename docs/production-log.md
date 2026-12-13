@@ -51,3 +51,5 @@
 - Technologická základna S07_Base vytvořena (59 objektů), projekt uložen, bez renderu. Následuje filmová kamera a tříbodové osvětlení pro kontrolu kompozice.
 
 - Filmová kamera 55 mm a tříbodové osvětlení vytvořeny, S07_Cinematography 4 objekty, projekt uložen. Bez renderu. Čeká se na screenshot z kamery a kontrolu kompozice.
+
+- Kompozice v Camera Perspective schválena pro první úsporný test snímku 1. Obě postavy a monitory v rámu. Skutečné osvětlení dosud neověřeno.
