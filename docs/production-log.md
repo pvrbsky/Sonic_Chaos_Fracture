@@ -71,3 +71,5 @@
 - Základní animace obou postav a kamery vytvořena, šest klíčových póz, projekt uložen na frame 72. Bez renderu a psychokinetických efektů. Následuje vizuální kontrola pózy.
 
 - Vizuální kontrola f72: základní animace funguje, Silverovu ruku je třeba vysunout od obličeje směrem mezi postavy. Následuje korekce klíčových póz před efekty.
+
+- Korekce Silverovy pravé paže numericky úspěšná, projekt uložen na f72. Následuje vizuální kontrola a psychokinetický efekt. Bez renderu.
