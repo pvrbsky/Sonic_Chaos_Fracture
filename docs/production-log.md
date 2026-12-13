@@ -106,3 +106,6 @@ Uživatel po kontrole preview MP4 schválil současnou animaci a požádal pokra
 
 ## 13. 12. – test original render f84 dokončen
 Profil original, frame 84, 1/1, 9.2 s, running false, exit_code 0, výstup original_d3f31f92bcbe. Preview téhož snímku 6.1 s, nárůst času 50.8 %. Rozlišení a vizuální kvalita výsledného PNG dosud přímo neověřeny; očekáváno 1920×1080 podle nastavení projektu. Další krok kontrola PNG, následně finální original sekvence 120 snímků bez dalších změn animace dle schválení uživatele. Rychlost celé FullHD sekvence zatím neověřena.
+
+## 13. 12. – FullHD test vizuálně schválen
+Dodaný obrázek f84 má ověřené rozlišení 1920×1080; materiály, postavy a psychokinetické oblouky vizuálně vyhovují. Bez dalších úprav dle rozhodnutí uživatele. Odeslán příkaz render_start profile original bez frame pro finální sekvenci 120 snímků; spuštění ani dokončení zatím nepotvrzeno. Další krok render_status, po dokončení kontrola kompletnosti PNG, vytvoření finálního MP4 H.264 CRF17/24 FPS a kontrola dekódování; následně galerie a README. Shot07 zatím neoznačovat za dokončený.
