@@ -69,3 +69,6 @@ Script c2d34a83... úspěšný, S07_Base 59 objektů, projekt uložen, postavy n
 
 ## 13. 12. – kamera a světla vytvořeny
 Script 15b511aa... úspěšný, S07_Cinematography 4 objekty (kamera a 3 area světla), kamera S07_FilmCamera 55 mm, pozice (0,-6.2,1.42), target (-.05,.05,.97). Key 380 W, ColdFill 180 W, CyanRim 260 W, fill/rim bez stínů podle skriptu. EEVEE FullHD, 120 frames/24 FPS. Projekt uložen, backup BeforeScript_1797179000952252500.blend. World.use_nodes DeprecationWarning pro Blender 6.0, bez chyby. Bez renderu. Další krok screenshot pohledu z kamery, kontrola kompozice a poté test osvětlení; skutečný vzhled a počet samples ještě ověřit.
+
+## 13. 12. – kompozice kamery schválena pro test
+Screenshot Camera Perspective: obě postavy celé v rámu, tři monitory viditelné, základna správně sestavena. Kompozice zatím statická a symetrická, Silver méně výrazný; plán pomalého přiblížení kamery a animace. Materiálový viewport není ověření filmových světel. Odeslán render_start profile preview frame 1, zatím nepotvrzen. Další krok kontrola výsledného snímku, světel a stínů, poté animace a efekty.
