@@ -93,3 +93,6 @@ Script e01a9c4a... úspěšný. ColdFill a CyanRim shadow off, taa_render_sample
 
 ## 13. 12. – optimalizovaný preview schválen
 Třetí preview frame 1 complete 1/1, 6.2 s, exit code 0, running false, složka preview_51ed966e8e49. Obrázek frame_0001(3) vizuálně schválen: reaktor, materiály a barevnost zachovány, bez zásadního zhoršení proti druhému preview. Úspora času 88.1 % proti 52.1 s, 59.7 % proti 15.4 s. FullHD čas zatím neověřen. Prostředí a světla ponechat. Další krok základní animace lokálními quaterniony (Eggman head turn, Silver pravá ruka, jemný pohyb těla, kamera); mimika a psychokineze samostatně. Kontrola kloubů a bounds před uložením. Žádný render neběží.
+
+## 13. 12. – základní animace vytvořena
+Script 7f682937... úspěšný, šest klíčových póz f1/24/48/72/96/120, Eggman Head yaw 0/3/28/30/24/12°, Silver pravá ruka blend 0/0/.12/1/1/.85. Podle skriptu animovány také Spine obou, Silver Head, UpperArm_R a ForeArm_R, kamera push-in .24 jednotky. Projekt uložen na frame 72, backup BeforeScript_1797183319495874800.blend. Bez renderu a psychokinetických efektů. Další krok screenshot frame 72, ověřit směr pohledu, deformace, polohu ruky a kompozici; podle výsledku upravit pózu, mimiku, prsty a přidat psychokinezi. Vizuální ani časová kontrola celé animace dosud neprovedena.
