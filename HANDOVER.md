@@ -75,3 +75,6 @@ Screenshot Camera Perspective: obě postavy celé v rámu, tři monitory viditel
 
 ## 13. 12. – první preview render dokončen
 Bearder render_status complete, profile preview, frame 1, 1/1, elapsed 15.4 s, exit_code 0, running false. Výstup Bearder_renders/Shot07 - The Alliance_preview_4444c91f2697. Vizuální výsledek zatím neposkytnut; rychlost FullHD nelze odvodit. Další krok otevřít PNG a poslat snímek, vyhodnotit světla/stíny a případné úpravy před animací.
+
+## 13. 12. – preview frame 1 vizuálně zkontrolován
+960×540 náhled: textury a oči obou postav správné, cyan osvětlení a červený kabát kontrastují, základna čitelná. Slabé kontaktní stíny, tři podobné monitory, zatím bez výrazné záře. Základní osvětlení schváleno, navrženo odlišit prostřední monitor energetickým reaktorem, přidat jemné kontaktní stíny a Fog Glow bez volumetriky. Další krok vizuální doladění, následně animace. Úpravy zatím nepotvrzeny.
