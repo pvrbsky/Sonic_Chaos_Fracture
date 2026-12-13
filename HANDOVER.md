@@ -60,3 +60,6 @@ Shot07 aktivní, 39 objektů, EEVEE Full HD, 24 FPS, zatím 250 frames, default 
 
 ## 13. 12. – společné rozmístění potvrzeno
 Script aef2404f... úspěšný. Eggman root posun (-.9,.12,0), rotace Z +25°, Silver rig posun (.85,-.05,0), rotace Z -25°. Silver lokální quaternion aim UpperArm L/R (±.55,0,-.83), ForeArm L/R (±.15,-.3,-.94), alignment 1.0, kontrola délek prošla. Eggman bounds X -1.42924..-.29589, Y -.38403.. .42931, Z .0000106..1.70284; Silver X .54552..1.21475, Y -.32352.. .36363, Z .00000015..1.18144. Bez překryvu, podlaha a výšky OK. 120 frames, 24 FPS, frame 1. Shot07 uložen, bez keyframes/renderu. Backup BeforeScript_1797178414321736600.blend. Další krok screenshot společného Layoutu, vizuální kontrola pózy, očí, orientace a materiálů, poté stavba základny.
+
+## 13. 12. – společný Layout vizuálně schválen
+Screenshot potvrzuje obě postavy s texturami, Silver otevřené oči, přirozené paže, Eggman správné proporce. Bez zjevných deformací. Zachovat měřítko a odstup, další natočení během animace. Další krok S07_Base: tmavá kovová podlaha, zadní stěna, řídicí konzole, 3 monitory s cyan grafikou, konstrukční sloupy a červené emisní pásy, jednoduchá geometrie bez volumetriky. Odeslán návrh stavby, výsledek zatím nepotvrzen. Poté screenshot a kamera/světla.
