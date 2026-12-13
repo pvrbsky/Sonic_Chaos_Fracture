@@ -72,3 +72,6 @@ Script 15b511aa... úspěšný, S07_Cinematography 4 objekty (kamera a 3 area sv
 
 ## 13. 12. – kompozice kamery schválena pro test
 Screenshot Camera Perspective: obě postavy celé v rámu, tři monitory viditelné, základna správně sestavena. Kompozice zatím statická a symetrická, Silver méně výrazný; plán pomalého přiblížení kamery a animace. Materiálový viewport není ověření filmových světel. Odeslán render_start profile preview frame 1, zatím nepotvrzen. Další krok kontrola výsledného snímku, světel a stínů, poté animace a efekty.
+
+## 13. 12. – první preview render dokončen
+Bearder render_status complete, profile preview, frame 1, 1/1, elapsed 15.4 s, exit_code 0, running false. Výstup Bearder_renders/Shot07 - The Alliance_preview_4444c91f2697. Vizuální výsledek zatím neposkytnut; rychlost FullHD nelze odvodit. Další krok otevřít PNG a poslat snímek, vyhodnotit světla/stíny a případné úpravy před animací.
