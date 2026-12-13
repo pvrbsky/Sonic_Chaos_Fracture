@@ -84,3 +84,6 @@ Script 452bfe7e... úspěšný, S07_VisualDetails 12 objektů reaktorové grafik
 
 ## 13. 12. – druhý preview dokončen, výkonnostní regrese
 Preview frame 1 complete, 1/1, exit code 0, 52.1 s, složka Bearder_renders/Shot07 - The Alliance_preview_cdadd3c5c9aa. První preview 15.4 s, nyní 3.38× (+238.3 %). Vizuální výsledek zatím neposkytnut. Pravděpodobné příčiny: zapnuté stíny fill/rim, zvýšené shadow rays/steps, Fog Glow; jednotlivé vlivy zatím neizolovány. Další krok screenshot druhého renderu, zachovat reaktorovou grafiku a podle vzhledu optimalizovat stíny samostatně, případně otestovat compositor. Neextrapolovat preview na FullHD jako potvrzený čas. Poté animace.
+
+## 13. 12. – druhý preview vizuálně zkontrolován
+Reaktorová grafika schválena, kontaktní stíny mírně lepší, Fog Glow v aktuálním obrazu sotva patrný. Vizuální přínos neospravedlňuje 52.1 s proti 15.4 s. Odeslán optimalizační skript: Key shadow on size 2.2, ColdFill/CyanRim shadow off, shadow_ray_count 1, shadow_step_count 4, taa_render_samples 16, raytracing off pokud dostupné. Zachovat reaktor a Fog Glow pro psychokinezi. Výsledek skriptu dosud nepotvrzen. Další krok třetí preview frame 1, porovnání času a vzhledu, poté animace. Příčina zpomalení dosud neizolována.
