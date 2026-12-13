@@ -103,3 +103,6 @@ Uživatel dodal Shot07_The_Alliance_PREVIEW.mp4. FFprobe potvrdil 960×540, 24 F
 
 ## 13. 12. – uživatel schválil animaci Shot07
 Uživatel po kontrole preview MP4 schválil současnou animaci a požádal pokračovat. Navrhovaná dodatečná reakce Eggmana se nebude realizovat. Zachovat stávající projekt a efekty beze změn. Odeslán příkaz render_start profile original frame 84 pro test FullHD před finální sekvencí; výsledek zatím nepotvrzen. Po úspěšném testu a kontrole obrazu následuje original render 120 snímků, MP4 a aktualizace galerie a stavu výroby. Zvuk a střih později.
+
+## 13. 12. – test original render f84 dokončen
+Profil original, frame 84, 1/1, 9.2 s, running false, exit_code 0, výstup original_d3f31f92bcbe. Preview téhož snímku 6.1 s, nárůst času 50.8 %. Rozlišení a vizuální kvalita výsledného PNG dosud přímo neověřeny; očekáváno 1920×1080 podle nastavení projektu. Další krok kontrola PNG, následně finální original sekvence 120 snímků bez dalších změn animace dle schválení uživatele. Rychlost celé FullHD sekvence zatím neověřena.
