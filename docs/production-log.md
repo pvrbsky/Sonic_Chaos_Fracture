@@ -47,3 +47,5 @@
 - Společné rozmístění Eggmana a Silvera úspěšné, Silverova póza geometricky prošla, bez překrývání, výšky a podlaha zachovány. Nastaveno 120 frames/24 FPS, projekt uložen. Čeká se na screenshot Layoutu.
 
 - Společný Layout vizuálně schválen: obě postavy texturované, Silver oči otevřené, bez zjevných deformací. Přechod ke stavbě technologické základny.
+
+- Technologická základna S07_Base vytvořena (59 objektů), projekt uložen, bez renderu. Následuje filmová kamera a tříbodové osvětlení pro kontrolu kompozice.
