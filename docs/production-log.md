@@ -55,3 +55,5 @@
 - Kompozice v Camera Perspective schválena pro první úsporný test snímku 1. Obě postavy a monitory v rámu. Skutečné osvětlení dosud neověřeno.
 
 - Preview render snímku 1 dokončen za 15.4 s, 1/1, exit code 0. Čeká se na vizuální kontrolu PNG.
+
+- Preview frame 1 vizuálně zkontrolován a základní osvětlení schváleno. Navrženy odlišná grafika prostředního monitoru, kontaktní stíny a jemný Fog Glow bez volumetriky.
