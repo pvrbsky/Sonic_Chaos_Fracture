@@ -69,3 +69,5 @@
 - Třetí preview 6.2 s, 1/1, bez chyby. Vizuálně schválen, úspora času 88.1 % proti 52.1 s. Přechod k animaci obou postav, prostředí zachovat.
 
 - Základní animace obou postav a kamery vytvořena, šest klíčových póz, projekt uložen na frame 72. Bez renderu a psychokinetických efektů. Následuje vizuální kontrola pózy.
+
+- Vizuální kontrola f72: základní animace funguje, Silverovu ruku je třeba vysunout od obličeje směrem mezi postavy. Následuje korekce klíčových póz před efekty.
