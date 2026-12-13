@@ -112,3 +112,6 @@ Dodaný obrázek f84 má ověřené rozlišení 1920×1080; materiály, postavy 
 
 ## 13. 12. – odstranění kontrolního MP4 na žádost uživatele
 Script 067b5cd8... úspěšně přesunul pouze Shot07_The_Alliance_PREVIEW.mp4 (0.63 MiB) do koše Windows. Zdrojové PNG a finální render nedotčeny. Automatická záloha BeforeScript_1797187114404441900.blend. Koš nevyprázdněn. Další krok ověřit render_status finální original sekvence, vytvořit a ověřit finální MP4; širší úklid až poté.
+
+## 13. 12. – finální render Shot07 dokončen
+Profil original, 120/120 snímků, 473.3 s (7 min 53.3 s), průměr 3.944 s/snímek, running false, exit_code 0, výstup original_fcd645779207. Preview sekvence 210.7 s, poměr 2.246×. Odeslán skript na ověření všech 120 PNG (1920×1080), vytvoření Shot07_The_Alliance_FINAL.mp4 (H.264 CRF17, preset slow, 24 FPS, yuv420p, faststart), úplné dekódování a ffprobe kontrolu rozlišení, délky 5 s a počtu snímků. Výsledek skriptu zatím nepotvrzen. Zdrojové PNG ponechat; po ověření finálního MP4 aktualizovat README a galerii, následně bezpečný úklid redundantních souborů. Shot07 zatím neoznačovat za MP4 dokončený.
