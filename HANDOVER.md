@@ -99,3 +99,6 @@ Script 7f682937... úspěšný, šest klíčových póz f1/24/48/72/96/120, Eggm
 
 ## 13. 12. – kontrola animace frame 72
 Screenshot potvrzuje otočení Eggmanovy hlavy k Silverovi a zvednutí Silverovy pravé ruky. Ruka je příliš blízko obličeje; navrženo vysunout ji do prostoru mezi postavami úpravou existujících quaternion keyframes f48/72/96/120, bez nové akce. Solid viewport šedý/kovový, materiály zde neposuzovat. Odeslán návrh korekce paže; výsledek zatím nepotvrzen. Poté screenshot f72, kontrola zápěstí a efekt psychokineze.
+
+## 13. 12. – korekce Silverova gesta potvrzena numericky
+Script 82c8c461... úspěšný, upraveny existující quaternion keyframes UpperArm_R/ForeArm_R f48/72/96/120. Hand f72 (.5957,-.0775,.6521), f96 (.5957,-.0795,.6527); head joint distance .2576 v obou. Kontroly délek prošly. Projekt uložen na f72, backup BeforeScript_1797183568967399600.blend. Bez renderu. Další krok screenshot f72, ověřit siluetu paže a prostor nad dlaní, poté psychokinetický efekt navázaný na Hand_R, mimika a testy animace. Vizuální korekce zatím nepotvrzena.
