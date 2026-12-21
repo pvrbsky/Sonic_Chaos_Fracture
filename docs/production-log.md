@@ -179,3 +179,11 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Testovací snímky `f020`, `f055`, `f105` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_14.mp4` (2,47 MiB, H.264, 24 FPS, 5 s) dokončeny za 4 min 22 s (2,10 s/snímek).
 - Náhled `docs/previews/shot14.jpg` (frame 105) přidán do galerie; `shots/14-18.md` aktualizován na `shots/15-18.md`.
 - Celkem hotovo **14/18 shotů (71/90 s, 78,9 %)**.
+
+
+## 21. 12. 2026 – Shot 15 obrazově dokončen (Tails pilotuje letadlo)
+- Procedurálně vymodelován červeno-bílý dvouplošník Tornado (`Shot15_Tails_Pilots_Tornado.blend`, `Shot15_Build_V1.py`) s roztočenou zlatou třílistou vrtulí, kokpitem s radarem, křídelními kanóny a kondenzačními stopami; do kokpitu usazen čistý `Tails_Flight_Ready.blend`.
+- Animace dynamického náklonu a průletu mraky za západu slunce s přestřelkou červených nepřátelských laserů a tyrkysových výbojů Tornada.
+- Testovací snímky `f020`, `f060`, `f105` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_15.mp4` (2,59 MiB, H.264, 24 FPS, 5 s) dokončeny za 3 min 04 s (1,44 s/snímek).
+- Náhled `docs/previews/shot15.jpg` (frame 105) přidán do galerie; `shots/15-18.md` aktualizován na `shots/16-18.md`.
+- Celkem hotovo **15/18 shotů (76/90 s, 84,4 %)**.
