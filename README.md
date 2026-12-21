@@ -2,7 +2,7 @@
 
 Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 minut, trailer 90 sekund. Repozitář zůstává soukromý do vydání traileru a samostatného rozhodnutí o zveřejnění.
 
-## Stav výroby – 13. 12. 2026
+## Stav výroby – 21. 12. 2026
 
 | Shot | Obsah | Délka | Stav |
 |---|---|---:|---|
@@ -13,9 +13,10 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [05](shots/05.md) | Silver – First Look | 6 s | MP4 dokončeno |
 | [06](shots/06.md) | Shadow v kouři | 5 s | MP4 dokončeno |
 | [07](shots/07.md) | The Alliance | 5 s | MP4 dokončeno |
-| [08–18](shots/06-18.md) | Zbývající storyboard | 54 s po zkrácení při střihu | Plán |
+| [08](shots/08.md) | Robotická armáda útočí na město | 5 s | MP4 dokončeno |
+| [09–18](shots/06-18.md) | Zbývající storyboard | 49 s po zkrácení při střihu | Plán |
 
-Hotový obraz: 36/90 s (40 %). Zvuková postprodukce a střih budou následovat.
+Hotový obraz: 41/90 s (45,6 %), 8/18 shotů. Zvuková postprodukce a střih budou následovat.
 
 ## Dokumentace
 
@@ -49,3 +50,7 @@ Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely
 ### Shot 06 – Shadow v kouři
 
 [![Shadow v kouři](docs/previews/shot06.jpg)](shots/06.md)
+
+### Shot 08 – Robotická armáda útočí na město
+
+[![Robotická armáda útočí na město](docs/previews/shot08.jpg)](shots/08.md)
