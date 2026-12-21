@@ -18,9 +18,10 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [10](shots/10.md) | Silver telekinezí zastaví Sonica | 5 s | MP4 dokončeno |
 | [11](shots/11.md) | Tails zachraňuje Sonica | 5 s | MP4 dokončeno |
 | [12](shots/12.md) | Shadow dramaticky vystupuje z kouře | 5 s | MP4 dokončeno |
-| [13–18](shots/13-18.md) | Zbývající storyboard | 29 s po zkrácení při střihu | Plán |
+| [13](shots/13.md) | Sonic a Shadow spojí síly | 5 s | MP4 dokončeno |
+| [14–18](shots/14-18.md) | Zbývající storyboard | 24 s po zkrácení při střihu | Plán |
 
-Hotový obraz: 61/90 s (67,8 %), 12/18 shotů. Zvuková postprodukce a střih budou následovat.
+Hotový obraz: 66/90 s (73,3 %), 13/18 shotů. Zvuková postprodukce a střih budou následovat.
 
 ## Dokumentace
 
@@ -78,3 +79,7 @@ Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely
 ### Shot 12 – Shadow dramaticky vystupuje z kouře
 
 [![Shadow dramaticky vystupuje z kouře](docs/previews/shot12.jpg)](shots/12.md)
+
+### Shot 13 – Sonic a Shadow spojí síly
+
+[![Sonic a Shadow spojí síly](docs/previews/shot13.jpg)](shots/13.md)
