@@ -23,9 +23,9 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [15](shots/15.md) | Tails pilotuje letadlo | 5 s | MP4 dokončeno |
 | [16](shots/16.md) | Knuckles ničí roboty | 5 s | MP4 dokončeno |
 | [17](shots/17.md) | Epický střet Sonica a Silvera | 5 s | MP4 dokončeno |
-| [18](shots/18.md) | Odhalení loga | 4 s po zkrácení při střihu (7 s originál) | V přípravě |
+| [18](shots/18.md) | Odhalení loga | 7 s | MP4 dokončeno |
 
-Hotový obraz: 86/90 s (95,6 %), 17/18 shotů. Zvuková postprodukce a střih budou následovat.
+Hotový obraz: **18/18 shotů (100 % obrazu traileru!)** — celkem 93 s hrubého obrazu (zkrácení o 3 s na cílových 90 s proběhne při finálním střihu). Zvuková postprodukce, hudba a střih budou následovat.
 
 ## Dokumentace
 
@@ -103,3 +103,7 @@ Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely
 ### Shot 17 – Epický střet Sonica a Silvera
 
 [![Epický střet Sonica a Silvera](docs/previews/shot17.jpg)](shots/17.md)
+
+### Shot 18 – Odhalení loga
+
+[![Odhalení loga SONIC: CHAOS FRACTURE](docs/previews/shot18.jpg)](shots/18.md)
