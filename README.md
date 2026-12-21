@@ -14,7 +14,7 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [06](shots/06.md) | Shadow v kouři | 5 s | MP4 dokončeno |
 | [07](shots/07.md) | The Alliance | 5 s | MP4 dokončeno |
 | [08](shots/08.md) | Robotická armáda útočí na město | 5 s | MP4 dokončeno |
-| [09–18](shots/06-18.md) | Zbývající storyboard | 49 s po zkrácení při střihu | Plán |
+| [09–18](shots/09-18.md) | Zbývající storyboard | 49 s po zkrácení při střihu | Plán |
 
 Hotový obraz: 41/90 s (45,6 %), 8/18 shotů. Zvuková postprodukce a střih budou následovat.
 
