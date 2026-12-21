@@ -16,9 +16,10 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [08](shots/08.md) | Robotická armáda útočí na město | 5 s | MP4 dokončeno |
 | [09](shots/09.md) | Knuckles bojuje s roboty | 5 s | MP4 dokončeno |
 | [10](shots/10.md) | Silver telekinezí zastaví Sonica | 5 s | MP4 dokončeno |
-| [11–18](shots/11-18.md) | Zbývající storyboard | 39 s po zkrácení při střihu | Plán |
+| [11](shots/11.md) | Tails zachraňuje Sonica | 5 s | MP4 dokončeno |
+| [12–18](shots/12-18.md) | Zbývající storyboard | 34 s po zkrácení při střihu | Plán |
 
-Hotový obraz: 51/90 s (56,7 %), 10/18 shotů. Zvuková postprodukce a střih budou následovat.
+Hotový obraz: 56/90 s (62,2 %), 11/18 shotů. Zvuková postprodukce a střih budou následovat.
 
 ## Dokumentace
 
@@ -68,3 +69,7 @@ Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely
 ### Shot 10 – Silver telekinezí zastaví Sonica
 
 [![Silver telekinezí zastaví Sonica](docs/previews/shot10.jpg)](shots/10.md)
+
+### Shot 11 – Tails zachraňuje Sonica
+
+[![Tails zachraňuje Sonica](docs/previews/shot11.jpg)](shots/11.md)
