@@ -171,3 +171,11 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Celkem hotovo **13/18 shotů (66/90 s, 73,3 %)**.
 
 - **Oprava očí Sonica:** přepnuto `extension = 'EXTEND'` na `Eyes - Iris/Pupil` a `Eyes - Catchlights` (odstraněno opakování duhovky po kraji bělma), přerenderováno 120/120 Full HD snímků, aktualizováno `Sonic_Shot_13.mp4` (3,60 MiB) a náhled `docs/previews/shot13.jpg`.
+
+
+## 21. 12. 2026 – Shot 14 obrazově dokončen (Eggman aktivuje obřího robota)
+- Připraven a převeden model Gun Beetle přes přenosný Blender 4.5.0 (`GunBeetle_Converted.blend`, 9 zabalených HD textur) a sestavena scéna `Shot14_Eggman_Activates_Robot.blend` (`Shot14_Build_V1.py`) s Dr. Eggmanem ze Shot 07 v temném ocelovém hangáru.
+- Animace aktivace u konzole, červené rázové vlny na startovací plošině, rozžhavení oka/reflektorů a vzletu obřího robota na plazmové trysce.
+- Testovací snímky `f020`, `f055`, `f105` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_14.mp4` (2,47 MiB, H.264, 24 FPS, 5 s) dokončeny za 4 min 22 s (2,10 s/snímek).
+- Náhled `docs/previews/shot14.jpg` (frame 105) přidán do galerie; `shots/14-18.md` aktualizován na `shots/15-18.md`.
+- Celkem hotovo **14/18 shotů (71/90 s, 78,9 %)**.
