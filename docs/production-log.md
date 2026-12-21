@@ -137,3 +137,11 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Testovací snímky `f020`, `f045`, `f079` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_09.mp4` (4,23 MiB, H.264, 24 FPS, 5 s) dokončeny za 4 min 34 s.
 - Náhled `docs/previews/shot09.jpg` (frame 79) přidán do galerie; `shots/09-18.md` aktualizován na `shots/10-18.md`.
 - Celkem hotovo **9/18 shotů (46/90 s, 51,1 %)**.
+
+
+## 21. 12. 2026 – Shot 10 obrazově dokončen (Silver telekinezí zastaví Sonica)
+- Sestavena scéna `Shot10_Silver_Stops_Sonic.blend` (`Shot10_Build_V1.py`): TBSF Sonic (optimalizované EEVEE PBR materiály bez cyklických driverů) + Silver ze Shot 05 na hlavní ulici Green Hills.
+- Animace sprintu Sonica s elektrickými stopami, náhlé zastavení a zvednutí do rotující tyrkysové psychokinetické klece (snímek 42), levitující kameny a přechod kamery do širokého pohledu na obě postavy.
+- Testovací snímky `f020`, `f044`, `f095` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_10.mp4` (3,94 MiB, H.264, 24 FPS, 5 s) dokončeny za 6 min 44 s.
+- Náhled `docs/previews/shot10.jpg` (frame 44) přidán do galerie; `shots/10-18.md` aktualizován na `shots/11-18.md`.
+- Celkem hotovo **10/18 shotů (51/90 s, 56,7 %)**.
