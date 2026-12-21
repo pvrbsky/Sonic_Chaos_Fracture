@@ -15,9 +15,10 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [07](shots/07.md) | The Alliance | 5 s | MP4 dokončeno |
 | [08](shots/08.md) | Robotická armáda útočí na město | 5 s | MP4 dokončeno |
 | [09](shots/09.md) | Knuckles bojuje s roboty | 5 s | MP4 dokončeno |
-| [10–18](shots/10-18.md) | Zbývající storyboard | 44 s po zkrácení při střihu | Plán |
+| [10](shots/10.md) | Silver telekinezí zastaví Sonica | 5 s | MP4 dokončeno |
+| [11–18](shots/11-18.md) | Zbývající storyboard | 39 s po zkrácení při střihu | Plán |
 
-Hotový obraz: 46/90 s (51,1 %), 9/18 shotů. Zvuková postprodukce a střih budou následovat.
+Hotový obraz: 51/90 s (56,7 %), 10/18 shotů. Zvuková postprodukce a střih budou následovat.
 
 ## Dokumentace
 
@@ -63,3 +64,7 @@ Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely
 ### Shot 09 – Knuckles bojuje s roboty
 
 [![Knuckles bojuje s roboty](docs/previews/shot09.jpg)](shots/09.md)
+
+### Shot 10 – Silver telekinezí zastaví Sonica
+
+[![Silver telekinezí zastaví Sonica](docs/previews/shot10.jpg)](shots/10.md)
