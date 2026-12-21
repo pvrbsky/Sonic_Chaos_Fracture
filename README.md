@@ -22,9 +22,10 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [14](shots/14.md) | Eggman aktivuje obřího robota | 5 s | MP4 dokončeno |
 | [15](shots/15.md) | Tails pilotuje letadlo | 5 s | MP4 dokončeno |
 | [16](shots/16.md) | Knuckles ničí roboty | 5 s | MP4 dokončeno |
-| [17–18](shots/17-18.md) | Zbývající storyboard | 9 s po zkrácení při střihu | Plán |
+| [17](shots/17.md) | Epický střet Sonica a Silvera | 5 s | MP4 dokončeno |
+| [18](shots/18.md) | Odhalení loga | 4 s po zkrácení při střihu (7 s originál) | V přípravě |
 
-Hotový obraz: 81/90 s (90,0 %), 16/18 shotů. Zvuková postprodukce a střih budou následovat.
+Hotový obraz: 86/90 s (95,6 %), 17/18 shotů. Zvuková postprodukce a střih budou následovat.
 
 ## Dokumentace
 
@@ -98,3 +99,7 @@ Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely
 ### Shot 16 – Knuckles ničí roboty
 
 [![Knuckles ničí roboty](docs/previews/shot16.jpg)](shots/16.md)
+
+### Shot 17 – Epický střet Sonica a Silvera
+
+[![Epický střet Sonica a Silvera](docs/previews/shot17.jpg)](shots/17.md)
