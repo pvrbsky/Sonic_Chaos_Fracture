@@ -169,3 +169,5 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Testovací snímky `f025`, `f055`, `f100` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_13.mp4` (3,61 MiB, H.264, 24 FPS, 5 s) dokončeny za 18 min 32 s.
 - Náhled `docs/previews/shot13.jpg` (frame 100) přidán do galerie; `shots/13-18.md` aktualizován na `shots/14-18.md`.
 - Celkem hotovo **13/18 shotů (66/90 s, 73,3 %)**.
+
+- **Oprava očí Sonica:** přepnuto `extension = 'EXTEND'` na `Eyes - Iris/Pupil` a `Eyes - Catchlights` (odstraněno opakování duhovky po kraji bělma), přerenderováno 120/120 Full HD snímků, aktualizováno `Sonic_Shot_13.mp4` (3,60 MiB) a náhled `docs/previews/shot13.jpg`.
