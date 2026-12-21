@@ -189,3 +189,11 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Celkem hotovo **15/18 shotů (76/90 s, 84,4 %)**.
 
 - **Oprava duhovek Tailse:** zprůhledněna vrstva `S11_Tails - Eyes - Catchlight` a zapojena `UV_Eyes` k `ViewportEye_Tails.png`, přerenderováno 120/120 Full HD snímků (3 min 05 s), aktualizováno `Sonic_Shot_15.mp4` (2,60 MiB) a náhled `docs/previews/shot15.jpg`.
+
+
+## 21. 12. 2026 – Shot 16 obrazově dokončen (Knuckles ničí roboty)
+- Sestavena scéna `Shot16_Knuckles_Smashes_Robots.blend` (`Shot16_Build_V1.py`): Knuckles (otevřené oči přes `MASK` na 222 vrcholech víček) + 3 Metal Sonicové + 3 Gun Beetle na zničeném náměstí při ohnivém soumraku.
+- Animace výskoku a drtivého Meteor Ground Slamu (snímek 50), trojité ohnivé rázové vlny, 36 létajících kusů asfaltu, explozí a odmrštění všech 6 robotů do vzduchu.
+- Testovací snímky `f028`, `f055`, `f095` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_16.mp4` (2,98 MiB, H.264, 24 FPS, 5 s) dokončeny za 3 min 58 s (1,90 s/snímek).
+- Náhled `docs/previews/shot16.jpg` (frame 55) přidán do galerie; `shots/16-18.md` aktualizován na `shots/17-18.md`.
+- Celkem hotovo **16/18 shotů (81/90 s, 90,0 %)**.
