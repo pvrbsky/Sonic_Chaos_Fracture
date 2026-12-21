@@ -19,9 +19,10 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [11](shots/11.md) | Tails zachraňuje Sonica | 5 s | MP4 dokončeno |
 | [12](shots/12.md) | Shadow dramaticky vystupuje z kouře | 5 s | MP4 dokončeno |
 | [13](shots/13.md) | Sonic a Shadow spojí síly | 5 s | MP4 dokončeno |
-| [14–18](shots/14-18.md) | Zbývající storyboard | 24 s po zkrácení při střihu | Plán |
+| [14](shots/14.md) | Eggman aktivuje obřího robota | 5 s | MP4 dokončeno |
+| [15–18](shots/15-18.md) | Zbývající storyboard | 19 s po zkrácení při střihu | Plán |
 
-Hotový obraz: 66/90 s (73,3 %), 13/18 shotů. Zvuková postprodukce a střih budou následovat.
+Hotový obraz: 71/90 s (78,9 %), 14/18 shotů. Zvuková postprodukce a střih budou následovat.
 
 ## Dokumentace
 
@@ -83,3 +84,7 @@ Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely
 ### Shot 13 – Sonic a Shadow spojí síly
 
 [![Sonic a Shadow spojí síly](docs/previews/shot13.jpg)](shots/13.md)
+
+### Shot 14 – Eggman aktivuje obřího robota
+
+[![Eggman aktivuje obřího robota](docs/previews/shot14.jpg)](shots/14.md)
