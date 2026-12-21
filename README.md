@@ -51,6 +51,10 @@ Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely
 
 [![Shadow v kouři](docs/previews/shot06.jpg)](shots/06.md)
 
+### Shot 07 – The Alliance
+
+[![The Alliance](docs/previews/shot07.jpg)](shots/07.md)
+
 ### Shot 08 – Robotická armáda útočí na město
 
 [![Robotická armáda útočí na město](docs/previews/shot08.jpg)](shots/08.md)
