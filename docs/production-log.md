@@ -161,3 +161,11 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Testovací snímky `f015`, `f065`, `f110` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_12.mp4` (3,26 MiB, H.264, 24 FPS, 5 s) dokončeny za 20 min 10 s.
 - Náhled `docs/previews/shot12.jpg` (frame 65) přidán do galerie; `shots/12-18.md` aktualizován na `shots/13-18.md`.
 - Celkem hotovo **12/18 shotů (61/90 s, 67,8 %)**.
+
+
+## 21. 12. 2026 – Shot 13 obrazově dokončen (Sonic a Shadow spojí síly)
+- Sestavena scéna `Shot13_Sonic_Shadow_Unite.blend` (`Shot13_Build_V1.py`) kombinující vyčištěného TBSF Sonica (sjednocený IK postoj obou paží) a TBSF Shadowa na noční hlavní ulici Green Hills.
+- Animace příběhu Sonica se světelnými pruhy vedle Shadowa, vzájemného kývnutí a společného zažehnutí modré rychlostní aury a karmínově-zlaté Chaos Energy s rázovou vlnou a dvoubarevným nasvícením.
+- Testovací snímky `f025`, `f055`, `f100` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_13.mp4` (3,61 MiB, H.264, 24 FPS, 5 s) dokončeny za 18 min 32 s.
+- Náhled `docs/previews/shot13.jpg` (frame 100) přidán do galerie; `shots/13-18.md` aktualizován na `shots/14-18.md`.
+- Celkem hotovo **13/18 shotů (66/90 s, 73,3 %)**.
