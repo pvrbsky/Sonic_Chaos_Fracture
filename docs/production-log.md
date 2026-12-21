@@ -153,3 +153,11 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Testovací snímky `f036`, `f045`, `f085` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_11.mp4` (2,84 MiB, H.264, 24 FPS, 5 s) dokončeny za 5 min 48 s.
 - Náhled `docs/previews/shot11.jpg` (frame 45) přidán do galerie; `shots/11-18.md` aktualizován na `shots/12-18.md`.
 - Celkem hotovo **11/18 shotů (56/90 s, 62,2 %)**.
+
+
+## 21. 12. 2026 – Shot 12 obrazově dokončen (Shadow dramaticky vystupuje z kouře)
+- Sestavena scéna `Shot12_Shadow_Emerges.blend` (`Shot12_Build_V1.py`) s TBSF Shadow Rig V1.0 (vyčištěné nevyužité kolekce a cyklické drivery, póza paží z ověřeného Shot 06).
+- Animace výstupu Shadowa z ohnivě červeného volumetrického kouře po mokré ulici s 65 poletujícími jiskrami, žhnoucími tryskami bot, rotujícími prstenci Chaos Energy a 48mm nájezdem kamery.
+- Testovací snímky `f015`, `f065`, `f110` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_12.mp4` (3,26 MiB, H.264, 24 FPS, 5 s) dokončeny za 20 min 10 s.
+- Náhled `docs/previews/shot12.jpg` (frame 65) přidán do galerie; `shots/12-18.md` aktualizován na `shots/13-18.md`.
+- Celkem hotovo **12/18 shotů (61/90 s, 67,8 %)**.
