@@ -14,9 +14,10 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [06](shots/06.md) | Shadow v kouři | 5 s | MP4 dokončeno |
 | [07](shots/07.md) | The Alliance | 5 s | MP4 dokončeno |
 | [08](shots/08.md) | Robotická armáda útočí na město | 5 s | MP4 dokončeno |
-| [09–18](shots/09-18.md) | Zbývající storyboard | 49 s po zkrácení při střihu | Plán |
+| [09](shots/09.md) | Knuckles bojuje s roboty | 5 s | MP4 dokončeno |
+| [10–18](shots/10-18.md) | Zbývající storyboard | 44 s po zkrácení při střihu | Plán |
 
-Hotový obraz: 41/90 s (45,6 %), 8/18 shotů. Zvuková postprodukce a střih budou následovat.
+Hotový obraz: 46/90 s (51,1 %), 9/18 shotů. Zvuková postprodukce a střih budou následovat.
 
 ## Dokumentace
 
@@ -58,3 +59,7 @@ Náhledy budou označeny jako skutečný render nebo ilustrace. Zdrojové modely
 ### Shot 08 – Robotická armáda útočí na město
 
 [![Robotická armáda útočí na město](docs/previews/shot08.jpg)](shots/08.md)
+
+### Shot 09 – Knuckles bojuje s roboty
+
+[![Knuckles bojuje s roboty](docs/previews/shot09.jpg)](shots/09.md)
