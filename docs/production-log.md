@@ -187,3 +187,5 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Testovací snímky `f020`, `f060`, `f105` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_15.mp4` (2,59 MiB, H.264, 24 FPS, 5 s) dokončeny za 3 min 04 s (1,44 s/snímek).
 - Náhled `docs/previews/shot15.jpg` (frame 105) přidán do galerie; `shots/15-18.md` aktualizován na `shots/16-18.md`.
 - Celkem hotovo **15/18 shotů (76/90 s, 84,4 %)**.
+
+- **Oprava duhovek Tailse:** zprůhledněna vrstva `S11_Tails - Eyes - Catchlight` a zapojena `UV_Eyes` k `ViewportEye_Tails.png`, přerenderováno 120/120 Full HD snímků (3 min 05 s), aktualizováno `Sonic_Shot_15.mp4` (2,60 MiB) a náhled `docs/previews/shot15.jpg`.
