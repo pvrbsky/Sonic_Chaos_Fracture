@@ -129,3 +129,11 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Testovací snímky `f001`, `f065`, `f105` vizuálně zkontrolovány a schváleny uživatelem.
 - Finální Full HD render 120/120 snímků (1920×1080, 24 FPS, EEVEE, 16 vzorků) dokončen za 305,9 s (průměr 2,549 s/snímek), 0 chybějících snímků; zakódováno `Sonic_Shot_08.mp4` a uložen náhled `docs/previews/shot08.jpg` (frame 105).
 - Celkem hotovo 8/18 shotů (41/90 s, 45,6 %).
+
+
+## 21. 12. 2026 – Shot 09 obrazově dokončen (Knuckles bojuje s roboty)
+- Knuckles ze Sonic Generations převeden přes Blender 4.5.0 (`Knuckles_Converted.blend`), srovnán na Z-up (`Knuckles_Ready.blend`, výška 1,12 m, 98 kostí).
+- Scéna `Shot09_Knuckles_Fight.blend` (`Shot09_Build_V1.py`): otevřené oči přes MASK modifikátor, bojová choreografie (pravý hák f44, levý zvedák f78) proti nalétávajícím Metal Sonicům na hlavní ulici Green Hills, ohnivé rázové vlny, jiskry, lasery a akční kamera.
+- Testovací snímky `f020`, `f045`, `f079` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_09.mp4` (4,23 MiB, H.264, 24 FPS, 5 s) dokončeny za 4 min 34 s.
+- Náhled `docs/previews/shot09.jpg` (frame 79) přidán do galerie; `shots/09-18.md` aktualizován na `shots/10-18.md`.
+- Celkem hotovo **9/18 shotů (46/90 s, 51,1 %)**.
