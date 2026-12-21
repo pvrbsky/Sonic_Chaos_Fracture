@@ -145,3 +145,11 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Testovací snímky `f020`, `f044`, `f095` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_10.mp4` (3,94 MiB, H.264, 24 FPS, 5 s) dokončeny za 6 min 44 s.
 - Náhled `docs/previews/shot10.jpg` (frame 44) přidán do galerie; `shots/10-18.md` aktualizován na `shots/11-18.md`.
 - Celkem hotovo **10/18 shotů (51/90 s, 56,7 %)**.
+
+
+## 21. 12. 2026 – Shot 11 obrazově dokončen (Tails zachraňuje Sonica)
+- Připraven čistý letecký asset `Tails_Flight_Ready.blend` bez cyklických závislostí se samostatně rotující vrtulí ze dvou ocasů.
+- Sestavena scéna `Shot11_Tails_Saves_Sonic.blend` (`Shot11_Build_V1.py`) v přímé návaznosti na Shot 10: Tailsův nálet, zlatý výboj rozbíjející Silverovu cyan klec (snímek 44), pád levitujících kamenů a odlet Tailse se Sonicem.
+- Testovací snímky `f036`, `f045`, `f085` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_11.mp4` (2,84 MiB, H.264, 24 FPS, 5 s) dokončeny za 5 min 48 s.
+- Náhled `docs/previews/shot11.jpg` (frame 45) přidán do galerie; `shots/11-18.md` aktualizován na `shots/12-18.md`.
+- Celkem hotovo **11/18 shotů (56/90 s, 62,2 %)**.
