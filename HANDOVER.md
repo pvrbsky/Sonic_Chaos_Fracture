@@ -190,3 +190,7 @@ Vymodelován ikonický červeno-bílý dvouplošník Tornado přímo v Blenderu 
 
 ### Oprava Shot 15 (21. 12. 2026) – doplnění modrých duhovek Tailse
 Na základě kontroly uživatele přepnuta krycí vrstva `S11_Tails - Eyes - Catchlight` na průhlednou (`Transparent BSDF`) a napojena správná UV vrstva `UV_Eyes` s `extension = 'EXTEND'` na `ViewportEye_Tails.png`. Scéna přerenderována v plném Full HD (120/120 snímků za 3 min 05 s), přepsáno finální `Sonic_Shot_15.mp4` (2,60 MiB) a aktualizován náhled `docs/previews/shot15.jpg` i `GitHub_Previews/shot15.jpg`.
+
+
+## 21. 12. 2026 – Shot 16 (Knuckles ničí roboty) obrazově dokončen
+Sestavena akční demoliční scéna `Shot16_Knuckles_Smashes_Robots.blend` (`Shot16_Build_V1.py`): Knuckles (`Knuckles_Ready.blend` s otevřenýma očima přes `MASK` na 222 vrcholech víček) vyskakuje nad obklíčení 3 Metal Soniců a 3 Gun Beetle robotů a ve snímku 50 provádí drtivý Meteor Ground Slam do asfaltu. Trojitá ohnivá rázová vlna, 36 létajících kusů asfaltu, 65 jisker a exploze rozmetají všech 6 robotů vysoko do vzduchu. Testovací snímky `f028`, `f055`, `f095` schváleny uživatelem. Finální Full HD render 120/120 snímků (1920×1080, 24 FPS, EEVEE) + zakódování `Sonic_Shot_16.mp4` (2,98 MiB, H.264, 5 s) dokončeny za 3 min 58 s (1,90 s/snímek); náhled `docs/previews/shot16.jpg` (`frame_0055.png`, 960×540) přidán do galerie a `GitHub_Previews/`. `shots/16-18.md` aktualizován na `shots/17-18.md`. Stav výroby: **81/90 s (90,0 %), 16/18 shotů** — zbývají už jen poslední **2 shoty** (Shot 17: Epický střet Sonica a Silvera, Shot 18: Odhalení loga)!
