@@ -197,3 +197,11 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Testovací snímky `f028`, `f055`, `f095` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_16.mp4` (2,98 MiB, H.264, 24 FPS, 5 s) dokončeny za 3 min 58 s (1,90 s/snímek).
 - Náhled `docs/previews/shot16.jpg` (frame 55) přidán do galerie; `shots/16-18.md` aktualizován na `shots/17-18.md`.
 - Celkem hotovo **16/18 shotů (81/90 s, 90,0 %)**.
+
+
+## 21. 12. 2026 – Shot 17 obrazově dokončen (Epický střet Sonica a Silvera)
+- Sestavena scéna `Shot17_Sonic_vs_Silver_Clash.blend` (`Shot17_Build_V1.py`): Sonic (s opravenýma `EXTEND` očima ze Shot 13) a Silver (ze Shot 05) nad noční ulicí Green Hills pod zářící fialovou dimenzionální trhlinou Chaos Fracture.
+- Animace vzdušného střetu (snímek 48) s energetickým jádrem, vertikálními a horizontálními rázovými vlnami, 14 levitujícími kameny, 70 jiskrami a 30mm obletovou kamerou s otřesem.
+- Testovací snímky `f025`, `f055`, `f100` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_17.mp4` (3,27 MiB, H.264, 24 FPS, 5 s) dokončeny za 7 min 14 s (3,41 s/snímek).
+- Náhled `docs/previews/shot17.jpg` (frame 55) přidán do galerie; `shots/17-18.md` nahrazen `shots/17.md` a `shots/18.md`.
+- Celkem hotovo **17/18 shotů (86/90 s, 95,6 %)**.
