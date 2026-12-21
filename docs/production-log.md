@@ -205,3 +205,10 @@ Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální M
 - Testovací snímky `f025`, `f055`, `f100` schváleny uživatelem; finální Full HD render 120/120 snímků + MP4 `Sonic_Shot_17.mp4` (3,27 MiB, H.264, 24 FPS, 5 s) dokončeny za 7 min 14 s (3,41 s/snímek).
 - Náhled `docs/previews/shot17.jpg` (frame 55) přidán do galerie; `shots/17-18.md` nahrazen `shots/17.md` a `shots/18.md`.
 - Celkem hotovo **17/18 shotů (86/90 s, 95,6 %)**.
+
+
+## 21. 12. 2026 – Shot 18 obrazově dokončen (Odhalení loga) – 100 % obrazu traileru hotovo!
+- Sestaveno závěrečné 3D odhalení loga `Shot18_Logo_Reveal.blend` (`Shot18_Build_V1.py`, 168 snímků / 7,0 s): velké elektricky modré 3D `SONIC` s modrými energetickými prstenci + pod ním vpravo zaprášené černé `CHAOS FRACTURE` s červeným žhnoucím ohraničením, červenou trhlinou a 140 prachovými částicemi.
+- Testovací snímky `f055`, `f095`, `f150` schváleny uživatelem; finální Full HD render 168/168 snímků + MP4 `Sonic_Shot_18.mp4` (3,77 MiB, H.264, 24 FPS, 7,0 s) dokončeny za 3 min 22 s (1,13 s/snímek).
+- Náhled `docs/previews/shot18.jpg` (frame 150) přidán do galerie; `shots/18.md` aktualizován jako dokončený.
+- **MILNÍK:** Obrazová část celého traileru je hotová — **18/18 shotů (100 %, 93 s hrubého obrazu na finální 90s střih + zvukovou postprodukci)**!
