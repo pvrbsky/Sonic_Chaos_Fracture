@@ -121,3 +121,11 @@ Script dbf4d8c3... úspěšný. Všech 120 PNG ověřeno na 1920×1080; Shot07_T
 
 ## STOP POINT – konec práce 13. 12. 2026
 Uživatel ukončuje práci. Shot07 The Alliance obrazově dokončen, finální MP4 H.264 CRF17, 1920×1080, 24 FPS, 120 snímků, 5 s, 1.7 MiB, úplné dekódování ověřeno. Finální render 473.3 s, exit 0, running false. Úklid script 345f0fd2... úspěšný: 282/282 souborů přesunuto do koše, 526.6 MiB, koš nevyprázdněn. Finální MP4, frame_0084.png, nejnovější záloha BeforeScript_1797187801026829300.blend a aktivní Shot07 - The Alliance.blend zachovány. Žádný další lokální příkaz není potřeba. README již 36/90 s (40 %), 7/18 shotů. Zbývá doplnit skutečný náhled Shot07 do galerie, poté navázat Shot08 podle shots/06-18.md; nejprve ověřit storyboard, stav bridge a nový projekt, nepřepisovat Shot07. Zvuk a střih později. Tento bod má přednost před staršími pokyny.
+
+
+## 21. 12. 2026 – Shot 08 obrazově dokončen (lokální Blender 5.3.1 bez Bearderu)
+- Metal Sonic ze Sonic Generations rozbalen a převeden přes přenosný Blender 4.5.0 (`MetalSonic_Converted.blend`); opravena 90° odchylka orientace rigu (`MetalSonic_Ready.blend`, max změna rest meshe `2,4e-7`).
+- Vytvořena scéna `Shot08_Robot_Attack.blend` (`Shot08_Build_V1.py`): město Green Hills v bouřlivém soumraku, armáda 35 Metal Soniců ve 3 pózách (velitel v popředí, letecká formace, útočníci s lasery, pozemní jednotky, roj na obloze), 3 načasované exploze, jiskry a dynamická kamera.
+- Testovací snímky `f001`, `f065`, `f105` vizuálně zkontrolovány a schváleny uživatelem.
+- Finální Full HD render 120/120 snímků (1920×1080, 24 FPS, EEVEE, 16 vzorků) dokončen za 305,9 s (průměr 2,549 s/snímek), 0 chybějících snímků; zakódováno `Sonic_Shot_08.mp4` a uložen náhled `docs/previews/shot08.jpg` (frame 105).
+- Celkem hotovo 8/18 shotů (41/90 s, 45,6 %).
