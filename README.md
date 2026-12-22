@@ -25,7 +25,7 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [17](shots/17.md) | Epický střet Sonica a Silvera | 5 s | MP4 dokončeno |
 | [18](shots/18.md) | Odhalení loga | 7 s | MP4 dokončeno |
 
-Hotový trailer: **18/18 shotů (100 %) — kompletní 93s Full HD trailer se zvukem je dokončen a zveřejněn na [DashVaultu](https://dashvault.drawingstudio.workers.dev/)!** Výroba samotného celovečerního filmu bude následovat.
+Hotový trailer: **18/18 shotů (100 %) — kompletní 93s Full HD trailer se zvukem je dokončen a zveřejněn na [DashVaultu](https://dashvault.drawingstudio.workers.dev/)!** Výroba samotného 30minutového filmu bude následovat.
 
 ## Dokumentace
 
