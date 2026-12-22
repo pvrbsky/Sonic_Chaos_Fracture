@@ -1,8 +1,8 @@
 # SONIC: CHAOS FRACTURE
 
-Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 minut, trailer 90 sekund. Repozitář zůstává soukromý do vydání traileru a samostatného rozhodnutí o zveřejnění.
+Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 minut, trailer dokončen a zveřejněn! 🎬 **[Přehrát trailer na DashVaultu](https://dashvault.drawingstudio.workers.dev/)** (*Sonic: Chaos Fracture - Official Fan-Made Movie Trailer*, 1:33, Full HD se zvukem).
 
-## Stav výroby – 21. 12. 2026
+## Stav výroby – 22. 12. 2026
 
 | Shot | Obsah | Délka | Stav |
 |---|---|---:|---|
@@ -25,7 +25,7 @@ Neoficiální fanouškovský 3D CGI film a trailer. Cíl: film přibližně 30 m
 | [17](shots/17.md) | Epický střet Sonica a Silvera | 5 s | MP4 dokončeno |
 | [18](shots/18.md) | Odhalení loga | 7 s | MP4 dokončeno |
 
-Hotový obraz: **18/18 shotů (100 % obrazu traileru!)** — celkem 93 s hrubého obrazu (zkrácení o 3 s na cílových 90 s proběhne při finálním střihu). Zvuková postprodukce, hudba a střih budou následovat.
+Hotový trailer: **18/18 shotů (100 %) — kompletní 93s Full HD trailer se zvukem je dokončen a zveřejněn na [DashVaultu](https://dashvault.drawingstudio.workers.dev/)!** Výroba samotného celovečerního filmu bude následovat.
 
 ## Dokumentace
 
