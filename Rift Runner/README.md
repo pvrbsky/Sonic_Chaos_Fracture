@@ -1,5 +1,7 @@
 # Rift Runner — dokumentace a stav rozpracování
 
+> **Rift Runner 1.5.0 – Realistic Worlds (Windows + Android):** [Vizuální aktualizace všech levelů, API a návod](1.5-Realistic-Worlds.md). Záplaty jsou nasazeny; Unity build a vizuální test zatím neověřen.
+
 > **Android 1.4.1 – mobilní hotfix Luminara a automatický PowerShell spouštěč:** [návod a stav testování](1.4.1-Android-AutoUpdate.md). Windows zůstává na 1.4.0; nový Android APK zatím nebyl ověřen na zařízení.
 
 > **Aktualizace 24. 12. 2026:** APK 1.3.1 bylo podle uživatele úspěšně sestaveno. Online obsah 1.4.0 (revize 6) je nasazen a zdrojové záplaty pro Windows a Android jsou dostupné z API. Nové binární buildy 1.4.0 zatím nebyly sestaveny. Podrobný postup, příběh, API, SHA-256 a stav testování: [Rift Runner 1.4 — Story Adventure](1.4-Story-Adventure.md).
