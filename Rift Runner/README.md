@@ -1,5 +1,9 @@
 # Rift Runner — dokumentace a stav rozpracování
 
+> **Aktualizace 24. 12. 2026:** APK 1.3.1 bylo podle uživatele úspěšně sestaveno. Online obsah 1.4.0 (revize 6) je nasazen a zdrojové záplaty pro Windows a Android jsou dostupné z API. Nové binární buildy 1.4.0 zatím nebyly sestaveny. Podrobný postup, příběh, API, SHA-256 a stav testování: [Rift Runner 1.4 — Story Adventure](1.4-Story-Adventure.md).
+>
+> Níže je zachován historický stav z 23. 12. 2026 pro diagnostiku.
+
 **Datum předání:** 23. 12. 2026  
 **Windows:** 1.3.1 (funkční online obsah podle testu hráče)  
 **Android:** 1.3.1 Mobile (zdrojový projekt připraven; APK dosud nesestaveno)  
